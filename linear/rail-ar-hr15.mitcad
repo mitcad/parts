@@ -11,7 +11,9 @@
       "expression": "600 mm",
       "unit": "mm",
       "value": 600.0,
-      "comment": "Length"
+      "comment": "Length",
+      "min": "40 mm",
+      "max": "1980 mm"
     },
     {
       "name": "d1",
@@ -52,13 +54,6 @@
       "value": 60.0,
       "comment": "Holes at the pitch distance",
       "owner": "F5"
-    },
-    {
-      "name": "Stock",
-      "expression": "'600'",
-      "unit": "Text",
-      "value": 0.0,
-      "comment": ""
     }
   ],
   "features": [
@@ -1450,37 +1445,36 @@
   ],
   "configurations": {
     "options": [
-      "Stock"
+      "L"
     ],
-    "closed": true,
     "parameters": [],
     "default": "600",
     "rows": [
       {
         "name": "600",
         "values": {
-          "Stock": "'600'"
+          "L": "600 mm"
         },
         "part_number": "AR-HR15-N-600"
       },
       {
         "name": "960",
         "values": {
-          "Stock": "'960'"
+          "L": "960 mm"
         },
         "part_number": "AR-HR15-N-960"
       },
       {
         "name": "1320",
         "values": {
-          "Stock": "'1320'"
+          "L": "1320 mm"
         },
         "part_number": "AR-HR15-N-1320"
       },
       {
         "name": "1980",
         "values": {
-          "Stock": "'1980'"
+          "L": "1980 mm"
         },
         "part_number": "AR-HR15-N-1980"
       }

@@ -11,14 +11,9 @@
       "expression": "600 mm",
       "unit": "mm",
       "value": 600.0,
-      "comment": "Length"
-    },
-    {
-      "name": "Stock",
-      "expression": "'600'",
-      "unit": "Text",
-      "value": 0.0,
-      "comment": ""
+      "comment": "Length",
+      "min": "40 mm",
+      "max": "1000 mm"
     }
   ],
   "features": [
@@ -487,30 +482,29 @@
   ],
   "configurations": {
     "options": [
-      "Stock"
+      "L"
     ],
-    "closed": true,
     "parameters": [],
     "default": "600",
     "rows": [
       {
         "name": "600",
         "values": {
-          "Stock": "'600'"
+          "L": "600 mm"
         },
         "part_number": "SBS20-600"
       },
       {
         "name": "800",
         "values": {
-          "Stock": "'800'"
+          "L": "800 mm"
         },
         "part_number": "SBS20-800"
       },
       {
         "name": "1000",
         "values": {
-          "Stock": "'1000'"
+          "L": "1000 mm"
         },
         "part_number": "SBS20-1000"
       }

@@ -11,7 +11,9 @@
       "expression": "300 mm",
       "unit": "mm",
       "value": 300.0,
-      "comment": "Length"
+      "comment": "Length",
+      "min": "50 mm",
+      "max": "6000 mm"
     }
   ],
   "features": [
@@ -3258,5 +3260,50 @@
       "uid": "F2.b0",
       "name": "Body1"
     }
-  ]
+  ],
+  "configurations": {
+    "options": [
+      "L"
+    ],
+    "parameters": [],
+    "default": "300 mm",
+    "rows": [
+      {
+        "name": "300 mm",
+        "values": {
+          "L": "300 mm"
+        }
+      },
+      {
+        "name": "6000 mm",
+        "values": {
+          "L": "6000 mm"
+        }
+      },
+      {
+        "name": "1980 mm",
+        "values": {
+          "L": "1980 mm"
+        }
+      },
+      {
+        "name": "1500 mm",
+        "values": {
+          "L": "1500 mm"
+        }
+      },
+      {
+        "name": "1000 mm",
+        "values": {
+          "L": "1000 mm"
+        }
+      },
+      {
+        "name": "500 mm",
+        "values": {
+          "L": "500 mm"
+        }
+      }
+    ]
+  }
 }

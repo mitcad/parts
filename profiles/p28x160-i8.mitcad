@@ -11,7 +11,9 @@
       "expression": "160 mm",
       "unit": "mm",
       "value": 160.0,
-      "comment": "Length"
+      "comment": "Length",
+      "min": "50 mm",
+      "max": "6000 mm"
     }
   ],
   "features": [
@@ -132,5 +134,32 @@
       "uid": "F2.b0",
       "name": "Body1"
     }
-  ]
+  ],
+  "configurations": {
+    "options": [
+      "L"
+    ],
+    "parameters": [],
+    "default": "160 mm",
+    "rows": [
+      {
+        "name": "160 mm",
+        "values": {
+          "L": "160 mm"
+        }
+      },
+      {
+        "name": "6000 mm",
+        "values": {
+          "L": "6000 mm"
+        }
+      },
+      {
+        "name": "1980 mm",
+        "values": {
+          "L": "1980 mm"
+        }
+      }
+    ]
+  }
 }

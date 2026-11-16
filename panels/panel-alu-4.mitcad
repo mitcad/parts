@@ -18,7 +18,9 @@
       "expression": "500 mm",
       "unit": "mm",
       "value": 500.0,
-      "comment": ""
+      "comment": "",
+      "min": "50 mm",
+      "max": "1490 mm"
     },
     {
       "name": "T",
@@ -50,13 +52,6 @@
       "value": 0.0,
       "comment": "Centred z",
       "owner": "F2"
-    },
-    {
-      "name": "Width",
-      "expression": "'80'",
-      "unit": "Text",
-      "value": 0.0,
-      "comment": ""
     }
   ],
   "features": [
@@ -141,61 +136,90 @@
   ],
   "configurations": {
     "options": [
-      "Width"
+      "W",
+      "L"
     ],
-    "closed": true,
-    "parameters": [
-      "W"
-    ],
+    "parameters": [],
     "default": "80",
     "rows": [
       {
         "name": "80",
         "values": {
-          "W": "80 mm",
-          "Width": "'80'"
+          "W": "80 mm"
         },
         "part_number": "Alu DIN/EN-Platte (5083) 4mm - Breite 80"
       },
       {
         "name": "90",
         "values": {
-          "W": "90 mm",
-          "Width": "'90'"
+          "W": "90 mm"
         },
         "part_number": "Alu DIN/EN-Platte (5083) 4mm - Breite 90"
       },
       {
         "name": "100",
         "values": {
-          "W": "100 mm",
-          "Width": "'100'"
+          "W": "100 mm"
         },
         "part_number": "Alu DIN/EN-Platte (5083) 4mm - Breite 100"
       },
       {
         "name": "120",
         "values": {
-          "W": "120 mm",
-          "Width": "'120'"
+          "W": "120 mm"
         },
         "part_number": "Alu DIN/EN-Platte (5083) 4mm - Breite 120"
       },
       {
         "name": "160",
         "values": {
-          "W": "160 mm",
-          "Width": "'160'"
+          "W": "160 mm"
         },
         "part_number": "Alu DIN/EN-Platte (5083) 4mm - Breite 160"
       },
       {
         "name": "200",
         "values": {
-          "W": "200 mm",
-          "Width": "'200'"
+          "W": "200 mm"
         },
         "part_number": "Alu DIN/EN-Platte (5083) 4mm - Breite 200"
+      },
+      {
+        "name": "1490 mm",
+        "values": {
+          "L": "1490 mm"
+        }
+      },
+      {
+        "name": "740 mm",
+        "values": {
+          "L": "740 mm"
+        }
+      },
+      {
+        "name": "490 mm",
+        "values": {
+          "L": "490 mm"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "name": "Listed W",
+        "comment": "W is one of the rows' sizes",
+        "then": [
+          {
+            "option": "W",
+            "values": [
+              "80 mm",
+              "90 mm",
+              "100 mm",
+              "120 mm",
+              "160 mm",
+              "200 mm"
+            ]
+          }
+        ]
       }
     ]
   }

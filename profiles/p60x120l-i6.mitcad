@@ -11,7 +11,9 @@
       "expression": "120 mm",
       "unit": "mm",
       "value": 120.0,
-      "comment": "Length"
+      "comment": "Length",
+      "min": "50 mm",
+      "max": "1980 mm"
     }
   ],
   "features": [
@@ -364,5 +366,38 @@
       "uid": "F2.b2",
       "name": "Body3"
     }
-  ]
+  ],
+  "configurations": {
+    "options": [
+      "L"
+    ],
+    "parameters": [],
+    "default": "120 mm",
+    "rows": [
+      {
+        "name": "120 mm",
+        "values": {
+          "L": "120 mm"
+        }
+      },
+      {
+        "name": "1980 mm",
+        "values": {
+          "L": "1980 mm"
+        }
+      },
+      {
+        "name": "1500 mm",
+        "values": {
+          "L": "1500 mm"
+        }
+      },
+      {
+        "name": "1000 mm",
+        "values": {
+          "L": "1000 mm"
+        }
+      }
+    ]
+  }
 }

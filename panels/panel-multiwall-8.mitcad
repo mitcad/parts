@@ -18,7 +18,9 @@
       "expression": "1000 mm",
       "unit": "mm",
       "value": 1000.0,
-      "comment": ""
+      "comment": "",
+      "min": "50 mm",
+      "max": "1964 mm"
     },
     {
       "name": "T",
@@ -50,13 +52,6 @@
       "value": 0.0,
       "comment": "Centred z",
       "owner": "F2"
-    },
-    {
-      "name": "Width",
-      "expression": "'169'",
-      "unit": "Text",
-      "value": 0.0,
-      "comment": ""
     }
   ],
   "features": [
@@ -141,37 +136,54 @@
   ],
   "configurations": {
     "options": [
-      "Width"
+      "W",
+      "L"
     ],
-    "closed": true,
-    "parameters": [
-      "W"
-    ],
+    "parameters": [],
     "default": "169",
     "rows": [
       {
         "name": "169",
         "values": {
-          "W": "169 mm",
-          "Width": "'169'"
+          "W": "169 mm"
         },
         "part_number": "Plate 169x1964 racking"
       },
       {
         "name": "269",
         "values": {
-          "W": "269 mm",
-          "Width": "'269'"
+          "W": "269 mm"
         },
         "part_number": "Plate 269x1964 racking"
       },
       {
         "name": "369",
         "values": {
-          "W": "369 mm",
-          "Width": "'369'"
+          "W": "369 mm"
         },
         "part_number": "Plate 369x1964 racking"
+      },
+      {
+        "name": "1964 mm",
+        "values": {
+          "L": "1964 mm"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "name": "Listed W",
+        "comment": "W is one of the rows' sizes",
+        "then": [
+          {
+            "option": "W",
+            "values": [
+              "169 mm",
+              "269 mm",
+              "369 mm"
+            ]
+          }
+        ]
       }
     ]
   }

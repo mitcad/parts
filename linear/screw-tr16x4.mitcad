@@ -18,7 +18,9 @@
       "expression": "500 mm",
       "unit": "mm",
       "value": 500.0,
-      "comment": ""
+      "comment": "",
+      "min": "20 mm",
+      "max": "500 mm"
     }
   ],
   "features": [
@@ -117,5 +119,20 @@
       "uid": "F1.b0",
       "name": "Body1"
     }
-  ]
+  ],
+  "configurations": {
+    "options": [
+      "L"
+    ],
+    "parameters": [],
+    "default": "500 mm",
+    "rows": [
+      {
+        "name": "500 mm",
+        "values": {
+          "L": "500 mm"
+        }
+      }
+    ]
+  }
 }

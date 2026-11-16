@@ -11,14 +11,9 @@
       "expression": "1980 mm",
       "unit": "mm",
       "value": 1980.0,
-      "comment": "Length"
-    },
-    {
-      "name": "Stock",
-      "expression": "'1980'",
-      "unit": "Text",
-      "value": 0.0,
-      "comment": ""
+      "comment": "Length",
+      "min": "10 mm",
+      "max": "1980 mm"
     }
   ],
   "features": [
@@ -211,23 +206,22 @@
   ],
   "configurations": {
     "options": [
-      "Stock"
+      "L"
     ],
-    "closed": true,
     "parameters": [],
     "default": "1980",
     "rows": [
       {
         "name": "1980",
         "values": {
-          "Stock": "'1980'"
+          "L": "1980 mm"
         },
         "part_number": "AHSW19-1980"
       },
       {
         "name": "1000",
         "values": {
-          "Stock": "'1000'"
+          "L": "1000 mm"
         },
         "part_number": "AHSW19-1000",
         "supplier_url": "https://www.motedis.com/en/Aluminium-hexagon-SW19-length-1000-mm"
@@ -235,7 +229,7 @@
       {
         "name": "250",
         "values": {
-          "Stock": "'250'"
+          "L": "250 mm"
         },
         "part_number": "AHSW19-250",
         "supplier_url": "https://www.motedis.com/en/Aluminium-hexagon-SW19-length-250mm"

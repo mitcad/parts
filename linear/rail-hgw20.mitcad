@@ -11,7 +11,9 @@
       "expression": "999 mm",
       "unit": "mm",
       "value": 999.0,
-      "comment": "Length"
+      "comment": "Length",
+      "min": "40 mm",
+      "max": "999 mm"
     },
     {
       "name": "d1",
@@ -1124,5 +1126,20 @@
       "uid": "F2.b0",
       "name": "Body1"
     }
-  ]
+  ],
+  "configurations": {
+    "options": [
+      "L"
+    ],
+    "parameters": [],
+    "default": "999 mm",
+    "rows": [
+      {
+        "name": "999 mm",
+        "values": {
+          "L": "999 mm"
+        }
+      }
+    ]
+  }
 }

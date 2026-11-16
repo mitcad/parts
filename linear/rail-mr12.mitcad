@@ -11,7 +11,9 @@
       "expression": "300 mm",
       "unit": "mm",
       "value": 300.0,
-      "comment": "Length"
+      "comment": "Length",
+      "min": "40 mm",
+      "max": "600 mm"
     },
     {
       "name": "d1",
@@ -36,13 +38,6 @@
       "value": 25.0,
       "comment": "Holes at the pitch distance",
       "owner": "F5"
-    },
-    {
-      "name": "Stock",
-      "expression": "'300'",
-      "unit": "Text",
-      "value": 0.0,
-      "comment": ""
     }
   ],
   "features": [
@@ -557,37 +552,36 @@
   ],
   "configurations": {
     "options": [
-      "Stock"
+      "L"
     ],
-    "closed": true,
     "parameters": [],
     "default": "300",
     "rows": [
       {
         "name": "300",
         "values": {
-          "Stock": "'300'"
+          "L": "300 mm"
         },
         "part_number": "MR12M-N-300"
       },
       {
         "name": "400",
         "values": {
-          "Stock": "'400'"
+          "L": "400 mm"
         },
         "part_number": "MR12M-N-400"
       },
       {
         "name": "500",
         "values": {
-          "Stock": "'500'"
+          "L": "500 mm"
         },
         "part_number": "MR12M-N-500"
       },
       {
         "name": "600",
         "values": {
-          "Stock": "'600'"
+          "L": "600 mm"
         },
         "part_number": "MR12M-N-600"
       }

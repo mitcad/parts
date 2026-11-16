@@ -11,7 +11,9 @@
       "expression": "1000 mm",
       "unit": "mm",
       "value": 1000.0,
-      "comment": ""
+      "comment": "",
+      "min": "10 mm",
+      "max": "6000 mm"
     },
     {
       "name": "W",
@@ -1392,9 +1394,13 @@
   "configurations": {
     "options": [
       "Size",
-      "Thickness"
+      "Thickness",
+      "L"
     ],
     "closed": true,
+    "open": [
+      "L"
+    ],
     "parameters": [
       "W",
       "T",

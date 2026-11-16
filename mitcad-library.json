@@ -4,7 +4,7 @@
   "id": "mitcad-parts",
   "name": "Mitcad parts",
   "description": "Mitcad's parts: ISO metric screws, nuts and washers, and slot profiles, connectors, nuts, caps, panels and linear parts for the BUILD tab.",
-  "library_version": "2.11.0",
+  "library_version": "2.12.0",
   "license": "MIT",
   "authors": [
     "Mitcad contributors"
@@ -20164,7 +20164,7 @@
       "path": "panels/panel-multiwall-8.mitcad",
       "category": "panels",
       "name": "Macrolon multi-wall sheet 8 mm",
-      "designation": "Multi-wall sheet {Width}x{L}x8",
+      "designation": "Multi-wall sheet {W}x{L}x8",
       "supplier": "Motedis",
       "part_number": "Plate 169x1964 racking",
       "supplier_url": "https://www.motedis.com/en/Macrolon-multi-wall-sheet-169x1964x8mm",
@@ -20221,7 +20221,7 @@
       "path": "panels/panel-alu-4.mitcad",
       "category": "panels",
       "name": "Aluminium plate 4 mm",
-      "designation": "Aluminium plate 4x{Width} L={L}",
+      "designation": "Aluminium plate 4x{W} L={L}",
       "supplier": "Motedis",
       "part_number": "Alu DIN/EN-Platte (5083) 4mm - Breite 80",
       "supplier_url": "https://www.motedis.com/en/Aluminium-plate-4x80-mm",
@@ -28345,87 +28345,6 @@
       }
     },
     {
-      "id": "p40x40-b6",
-      "path": "profiles/p40x40-b6.mitcad",
-      "category": "profiles",
-      "name": "Profile 40x40 B-type slot 6",
-      "designation": "Profile 40x40 B6 L={L}",
-      "supplier": "Motedis",
-      "part_number": "40x40 nut 6",
-      "supplier_url": "https://www.motedis.com/en/Profile-40x40-B-type-slot-6",
-      "preview": "previews/p40x40-b6.png",
-      "build": {
-        "role": "profile",
-        "system": {
-          "type": "B",
-          "slot": 6,
-          "grid": 20
-        },
-        "length": {
-          "parameter": "L",
-          "min": "50 mm",
-          "max": "1980 mm",
-          "stock": [
-            "1980 mm",
-            "1500 mm",
-            "1000 mm"
-          ]
-        },
-        "section": {
-          "width": "40 mm",
-          "height": "40 mm"
-        },
-        "slot": {
-          "depth": "5.5 mm",
-          "opening": "6.2 mm",
-          "inner_width": "12 mm"
-        },
-        "mass_per_metre": "1.25 kg",
-        "frames": [
-          {
-            "name": "end_a",
-            "kind": "end"
-          },
-          {
-            "name": "end_b",
-            "kind": "end"
-          },
-          {
-            "name": "slot_x+_1",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x+_2",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x-_1",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x-_2",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_y+_1",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_y+_2",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_y-_1",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_y-_2",
-            "kind": "slot"
-          }
-        ]
-      }
-    },
-    {
       "id": "p60x60-b6",
       "path": "profiles/p60x60-b6.mitcad",
       "category": "profiles",
@@ -30266,73 +30185,6 @@
       }
     },
     {
-      "id": "p40x10-i5",
-      "path": "profiles/p40x10-i5.mitcad",
-      "category": "profiles",
-      "name": "Profile 40x10 I-type slot 5",
-      "designation": "Profile 40x10 I5 L={L}",
-      "supplier": "Motedis",
-      "part_number": "10x40 nut 5",
-      "supplier_url": "https://www.motedis.com/en/Profile-40x10-I-Type-slot-5",
-      "preview": "previews/p40x10-i5.png",
-      "build": {
-        "role": "profile",
-        "system": {
-          "type": "I",
-          "slot": 5,
-          "grid": 20
-        },
-        "length": {
-          "parameter": "L",
-          "min": "50 mm",
-          "max": "1980 mm",
-          "stock": [
-            "1980 mm",
-            "1500 mm",
-            "1000 mm"
-          ]
-        },
-        "section": {
-          "width": "10 mm",
-          "height": "40 mm"
-        },
-        "slot": {
-          "depth": "6.35 mm",
-          "opening": "5.2 mm",
-          "inner_width": "11.2 mm"
-        },
-        "mass_per_metre": "0.65 kg",
-        "frames": [
-          {
-            "name": "end_a",
-            "kind": "end"
-          },
-          {
-            "name": "end_b",
-            "kind": "end"
-          },
-          {
-            "name": "core_1",
-            "kind": "bore",
-            "diameter": "3.3 mm"
-          },
-          {
-            "name": "core_2",
-            "kind": "bore",
-            "diameter": "3.3 mm"
-          },
-          {
-            "name": "slot_x+_1",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x+_2",
-            "kind": "slot"
-          }
-        ]
-      }
-    },
-    {
       "id": "p40x40-i5",
       "path": "profiles/p40x40-i5.mitcad",
       "category": "profiles",
@@ -30433,118 +30285,6 @@
       }
     },
     {
-      "id": "p30x12l-i6",
-      "path": "profiles/p30x12l-i6.mitcad",
-      "category": "profiles",
-      "name": "Profile 30x12L I-type slot 6",
-      "designation": "Profile 30x12L I6 L={L}",
-      "supplier": "Motedis",
-      "part_number": "12x30 nut 6",
-      "supplier_url": "https://www.motedis.com/en/Profile-30x120L-I-Type-Slot-6-Copy",
-      "preview": "previews/p30x12l-i6.png",
-      "build": {
-        "role": "profile",
-        "system": {
-          "type": "I",
-          "slot": 6,
-          "grid": 30
-        },
-        "length": {
-          "parameter": "L",
-          "min": "50 mm",
-          "max": "1980 mm",
-          "stock": [
-            "1980 mm",
-            "1500 mm",
-            "1000 mm"
-          ]
-        },
-        "section": {
-          "width": "12 mm",
-          "height": "30 mm"
-        },
-        "slot": {
-          "depth": "9.9 mm",
-          "opening": "6.4 mm",
-          "inner_width": "16.4 mm"
-        },
-        "mass_per_metre": "0.43 kg",
-        "frames": [
-          {
-            "name": "end_a",
-            "kind": "end"
-          },
-          {
-            "name": "end_b",
-            "kind": "end"
-          },
-          {
-            "name": "slot_x+_1",
-            "kind": "slot"
-          }
-        ]
-      }
-    },
-    {
-      "id": "p30x30l-i6",
-      "path": "profiles/p30x30l-i6.mitcad",
-      "category": "profiles",
-      "name": "Profile 30x30L I-type slot 6",
-      "designation": "Profile 30x30L I6 L={L}",
-      "supplier": "Motedis",
-      "part_number": "019597",
-      "supplier_url": "https://www.motedis.com/en/Profile-30x30L-I-Type-Slot-6",
-      "preview": "previews/p30x30l-i6.png",
-      "build": {
-        "role": "profile",
-        "system": {
-          "type": "I",
-          "slot": 6,
-          "grid": 30
-        },
-        "length": {
-          "parameter": "L",
-          "min": "50 mm",
-          "max": "6000 mm",
-          "stock": [
-            "6000 mm",
-            "1980 mm",
-            "1500 mm",
-            "1000 mm",
-            "500 mm"
-          ]
-        },
-        "section": {
-          "width": "30 mm",
-          "height": "30 mm"
-        },
-        "slot": {
-          "depth": "9.9 mm",
-          "opening": "6.4 mm",
-          "inner_width": "16.4 mm"
-        },
-        "mass_per_metre": "0.91 kg",
-        "frames": [
-          {
-            "name": "end_a",
-            "kind": "end"
-          },
-          {
-            "name": "end_b",
-            "kind": "end"
-          },
-          {
-            "name": "slot_x+_1",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x-_1",
-            "kind": "slot"
-          }
-        ]
-      }
-    },
-    {
       "id": "p30x60l-i6",
       "path": "profiles/p30x60l-i6.mitcad",
       "category": "profiles",
@@ -30598,63 +30338,6 @@
           },
           {
             "name": "slot_y-_1",
-            "kind": "slot"
-          }
-        ]
-      }
-    },
-    {
-      "id": "p60x12l-i6",
-      "path": "profiles/p60x12l-i6.mitcad",
-      "category": "profiles",
-      "name": "Profile 60x12L I-type slot 6",
-      "designation": "Profile 60x12L I6 L={L}",
-      "supplier": "Motedis",
-      "part_number": "12x60 nut 6",
-      "supplier_url": "https://www.motedis.com/en/Profile-60x12L-I-Type-Slot-6",
-      "preview": "previews/p60x12l-i6.png",
-      "build": {
-        "role": "profile",
-        "system": {
-          "type": "I",
-          "slot": 6,
-          "grid": 30
-        },
-        "length": {
-          "parameter": "L",
-          "min": "50 mm",
-          "max": "1980 mm",
-          "stock": [
-            "1980 mm",
-            "1500 mm",
-            "1000 mm"
-          ]
-        },
-        "section": {
-          "width": "12 mm",
-          "height": "60 mm"
-        },
-        "slot": {
-          "depth": "9.9 mm",
-          "opening": "6.4 mm",
-          "inner_width": "16.4 mm"
-        },
-        "mass_per_metre": "0.81 kg",
-        "frames": [
-          {
-            "name": "end_a",
-            "kind": "end"
-          },
-          {
-            "name": "end_b",
-            "kind": "end"
-          },
-          {
-            "name": "slot_x+_1",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x+_2",
             "kind": "slot"
           }
         ]
@@ -31358,72 +31041,6 @@
           },
           {
             "name": "slot_y-_1",
-            "kind": "slot"
-          }
-        ]
-      }
-    },
-    {
-      "id": "p40x80-ul-2n180g-i8",
-      "path": "profiles/p40x80-ul-2n180g-i8.mitcad",
-      "category": "profiles",
-      "name": "Profile 40x80 UL 2N180G I-type slot 8",
-      "designation": "Profile 40x80 UL 2N180G I8 L={L}",
-      "supplier": "Motedis",
-      "part_number": "I8 4080E2NP",
-      "supplier_url": "https://www.motedis.com/en/Profile-40x80-UL-2N180G-I-type-slot-8",
-      "preview": "previews/p40x80-ul-2n180g-i8.png",
-      "build": {
-        "role": "profile",
-        "system": {
-          "type": "I",
-          "slot": 8,
-          "grid": 40
-        },
-        "length": {
-          "parameter": "L",
-          "min": "50 mm",
-          "max": "1980 mm",
-          "stock": [
-            "1980 mm",
-            "1500 mm"
-          ]
-        },
-        "section": {
-          "width": "80 mm",
-          "height": "40 mm"
-        },
-        "slot": {
-          "depth": "12.25 mm",
-          "opening": "8.2 mm",
-          "inner_width": "20.2 mm"
-        },
-        "mass_per_metre": "2.23 kg",
-        "frames": [
-          {
-            "name": "end_a",
-            "kind": "end"
-          },
-          {
-            "name": "end_b",
-            "kind": "end"
-          },
-          {
-            "name": "core_1",
-            "kind": "bore",
-            "diameter": "6.8 mm"
-          },
-          {
-            "name": "core_2",
-            "kind": "bore",
-            "diameter": "6.8 mm"
-          },
-          {
-            "name": "slot_x+_1",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x-_1",
             "kind": "slot"
           }
         ]
@@ -60025,153 +59642,6 @@
         ]
       },
       "description": "9 sizes, 4 to 30."
-    },
-    {
-      "id": "osb-3",
-      "path": "sheets/osb-3.mitcad",
-      "category": "sheets",
-      "name": "OSB/3 board",
-      "keywords": [
-        "osb",
-        "oriented strand board",
-        "sheet",
-        "board",
-        "sheathing"
-      ],
-      "license": "MIT",
-      "designation": "OSB/3 {Thickness} mm",
-      "preview": "previews/osb-3.png",
-      "build": {
-        "role": "panel",
-        "availability": "standard",
-        "material": {
-          "product": "osb",
-          "species": "",
-          "finish": "unsanded",
-          "grade": "",
-          "density": 620
-        },
-        "panel": {
-          "mount": "face",
-          "thickness": "T",
-          "width": "W",
-          "height": "H",
-          "stock": [
-            [
-              1200,
-              2400
-            ],
-            [
-              1220,
-              2440
-            ],
-            [
-              1250,
-              2500
-            ]
-          ]
-        },
-        "rows": {
-          "9": {
-            "availability": "less common"
-          },
-          "11": {
-            "availability": "less common"
-          },
-          "12": {
-            "availability": "standard"
-          },
-          "15": {
-            "availability": "standard"
-          },
-          "18": {
-            "availability": "standard"
-          },
-          "22": {
-            "availability": "standard"
-          },
-          "25": {
-            "availability": "less common"
-          }
-        },
-        "frames": [
-          {
-            "name": "face",
-            "kind": "face"
-          }
-        ]
-      },
-      "description": "7 sizes, 9 to 25."
-    },
-    {
-      "id": "chipboard-p5",
-      "path": "sheets/chipboard-p5.mitcad",
-      "category": "sheets",
-      "name": "Chipboard P5",
-      "keywords": [
-        "chipboard",
-        "particle board",
-        "sheet",
-        "board",
-        "flooring"
-      ],
-      "license": "MIT",
-      "designation": "Chipboard P5 {Thickness} mm",
-      "preview": "previews/chipboard-p5.png",
-      "build": {
-        "role": "panel",
-        "availability": "standard",
-        "material": {
-          "product": "chipboard",
-          "species": "",
-          "finish": "sanded",
-          "grade": "",
-          "density": 680
-        },
-        "panel": {
-          "mount": "face",
-          "thickness": "T",
-          "width": "W",
-          "height": "H",
-          "stock": [
-            [
-              1200,
-              2400
-            ],
-            [
-              600,
-              2400
-            ]
-          ]
-        },
-        "rows": {
-          "10": {
-            "availability": "less common"
-          },
-          "12": {
-            "availability": "standard"
-          },
-          "16": {
-            "availability": "standard"
-          },
-          "18": {
-            "availability": "standard"
-          },
-          "22": {
-            "availability": "standard"
-          },
-          "25": {
-            "availability": "less common"
-          }
-        },
-        "frames": [
-          {
-            "name": "face",
-            "kind": "face"
-          }
-        ]
-      },
-      "description": "6 sizes, 10 to 25."
     },
     {
       "id": "floorboard-tg",

@@ -25,7 +25,9 @@
       "expression": "3000 mm",
       "unit": "mm",
       "value": 3000.0,
-      "comment": ""
+      "comment": "",
+      "min": "100 mm",
+      "max": "6000 mm"
     },
     {
       "name": "TL",
@@ -1011,9 +1013,13 @@
   "configurations": {
     "options": [
       "Thickness",
-      "Width"
+      "Width",
+      "L"
     ],
     "closed": true,
+    "open": [
+      "L"
+    ],
     "parameters": [
       "W",
       "T",

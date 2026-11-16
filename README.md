@@ -26,6 +26,8 @@ keep reading their parts at the versions they recorded.
 What the recent versions added (Update in MitCad's library browser fetches
 the newest):
 
+- 2.12.0: a length for every part cut to length (profiles, tubes, timber,
+  rails, strips and panels), typed or chosen from its stock lengths.
 - 2.11.0: the square and rectangular steel tubes to ASTM A500 (HSS) in inch
   sizes (search A500 or HSS), and a square and a rectangular steel tube of
   any size you type.

@@ -11,7 +11,9 @@
       "expression": "79.8947 mm",
       "unit": "mm",
       "value": 79.8947,
-      "comment": "Length"
+      "comment": "Length",
+      "min": "50 mm",
+      "max": "6000 mm"
     }
   ],
   "features": [
@@ -248,5 +250,32 @@
       "uid": "F2.b1",
       "name": "Body2"
     }
-  ]
+  ],
+  "configurations": {
+    "options": [
+      "L"
+    ],
+    "parameters": [],
+    "default": "79.8947 mm",
+    "rows": [
+      {
+        "name": "79.8947 mm",
+        "values": {
+          "L": "79.8947 mm"
+        }
+      },
+      {
+        "name": "6000 mm",
+        "values": {
+          "L": "6000 mm"
+        }
+      },
+      {
+        "name": "1980 mm",
+        "values": {
+          "L": "1980 mm"
+        }
+      }
+    ]
+  }
 }

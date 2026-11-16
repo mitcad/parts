@@ -11,7 +11,9 @@
       "expression": "1000 mm",
       "unit": "mm",
       "value": 1000.0,
-      "comment": "Length"
+      "comment": "Length",
+      "min": "50 mm",
+      "max": "1500 mm"
     }
   ],
   "features": [
@@ -1230,5 +1232,26 @@
       "uid": "F2.b0",
       "name": "Body1"
     }
-  ]
+  ],
+  "configurations": {
+    "options": [
+      "L"
+    ],
+    "parameters": [],
+    "default": "1000 mm",
+    "rows": [
+      {
+        "name": "1000 mm",
+        "values": {
+          "L": "1000 mm"
+        }
+      },
+      {
+        "name": "1500 mm",
+        "values": {
+          "L": "1500 mm"
+        }
+      }
+    ]
+  }
 }

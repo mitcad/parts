@@ -11,14 +11,9 @@
       "expression": "77 mm",
       "unit": "mm",
       "value": 77.0,
-      "comment": "Length"
-    },
-    {
-      "name": "Length",
-      "expression": "'77 mm'",
-      "unit": "Text",
-      "value": 0.0,
-      "comment": ""
+      "comment": "Length",
+      "min": "10 mm",
+      "max": "80 mm"
     }
   ],
   "features": [
@@ -263,27 +258,22 @@
   ],
   "configurations": {
     "options": [
-      "Length"
-    ],
-    "closed": true,
-    "parameters": [
       "L"
     ],
+    "parameters": [],
     "default": "77 mm",
     "rows": [
       {
         "name": "77 mm",
         "values": {
-          "L": "77 mm",
-          "Length": "'77 mm'"
+          "L": "77 mm"
         },
         "part_number": "AHSW19-77"
       },
       {
         "name": "80 mm",
         "values": {
-          "L": "80 mm",
-          "Length": "'80 mm'"
+          "L": "80 mm"
         },
         "part_number": "AHSW19-80",
         "supplier_url": "https://www.motedis.com/en/Aluminium-hexagon-SW19-length-80mm-M8-all-the-way-through"
