@@ -55,7 +55,33 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Motedis_LP90104B"
+      "name": "Motedis_LP90104B",
+      "appearance": "custom1"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 224 223 219",
+      "base_color": [
+        0.878431,
+        0.87451,
+        0.858824
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

@@ -161,31 +161,138 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Solid1"
+      "name": "Solid1",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b1",
-      "name": "Solid2"
+      "name": "Solid2",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b2",
-      "name": "Solid3"
+      "name": "Solid3",
+      "appearance": "custom3",
+      "face_appearances": {
+        "F1:import(172)": "custom4",
+        "F1:import(174)": "custom4",
+        "F1:import(178)": "custom4",
+        "F1:import(179)": "custom4"
+      }
     },
     {
       "uid": "F1.b3",
-      "name": "Solid4"
+      "name": "Solid4",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b4",
-      "name": "Solid5"
+      "name": "Solid5",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b5",
-      "name": "M4H"
+      "name": "M4H",
+      "appearance": "custom3"
     },
     {
       "uid": "F1.b6",
-      "name": "M4H (2)"
+      "name": "M4H (2)",
+      "appearance": "custom3"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 26 26 26",
+      "base_color": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 51 51 51",
+      "base_color": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom3",
+      "name": "Imported color 191 191 191",
+      "base_color": [
+        0.74902,
+        0.74902,
+        0.74902
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom4",
+      "name": "Imported color 244 244 244",
+      "base_color": [
+        0.956863,
+        0.956863,
+        0.956863
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

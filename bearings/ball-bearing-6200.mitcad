@@ -91,15 +91,66 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "3"
+      "name": "3",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b1",
-      "name": "1"
+      "name": "1",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b2",
-      "name": "2"
+      "name": "2",
+      "appearance": "custom2"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 10 10 10",
+      "base_color": [
+        0.039216,
+        0.039216,
+        0.039216
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 190 188 186",
+      "base_color": [
+        0.745098,
+        0.737255,
+        0.729412
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ],
   "configurations": {

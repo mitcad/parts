@@ -4,7 +4,7 @@
   "id": "mitcad-parts",
   "name": "Mitcad parts",
   "description": "Mitcad's parts: ISO metric screws, nuts and washers, and slot profiles, connectors, nuts, caps, panels and linear parts for the BUILD tab.",
-  "library_version": "2.12.0",
+  "library_version": "2.13.0",
   "license": "MIT",
   "authors": [
     "Mitcad contributors"
@@ -18,6 +18,10 @@
     "ISO 7089",
     "ISO 261",
     "ISO 724",
+    "ASME B18.2.1",
+    "ASME B18.2.2",
+    "ASME B18.22.1",
+    "ASME B1.1",
     "Tabulated for this library; see SOURCES.md"
   ],
   "units": "mm",
@@ -33,6 +37,10 @@
     {
       "id": "dimensioned-timber",
       "name": "Wood/Dimensioned timber"
+    },
+    {
+      "id": "dimensional-lumber",
+      "name": "Wood/Dimensional lumber (inch)"
     },
     {
       "id": "tongue-and-groove",
@@ -139,8 +147,16 @@
       "name": "Hardware/Castors and wheels"
     },
     {
+      "id": "cabinet-hardware",
+      "name": "Hardware/Cabinet hinges and slides"
+    },
+    {
       "id": "workshop",
       "name": "Workshop"
+    },
+    {
+      "id": "rivet-nuts",
+      "name": "General fasteners/Rivet nuts"
     }
   ],
   "components": [
@@ -341,6 +357,66 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "9.757 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "9.757 mm"
+          },
+          {
+            "name": "mount_a_hole_3",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "27.797 mm"
+          },
+          {
+            "name": "mount_a_hole_4",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "10.766 mm"
+          },
+          {
+            "name": "mount_a_hole_5",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "10.766 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "9.757 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "9.757 mm"
+          },
+          {
+            "name": "mount_b_hole_3",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "27.797 mm"
+          },
+          {
+            "name": "mount_b_hole_4",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "10.766 mm"
+          },
+          {
+            "name": "mount_b_hole_5",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "10.766 mm"
           }
         ],
         "connector": {
@@ -371,7 +447,14 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2",
+                "mount_a_hole_3",
+                "mount_a_hole_4",
+                "mount_a_hole_5"
+              ]
             },
             {
               "frame": "mount_b",
@@ -384,7 +467,14 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2",
+                "mount_b_hole_3",
+                "mount_b_hole_4",
+                "mount_b_hole_5"
+              ]
             }
           ]
         }
@@ -496,6 +586,54 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_a_hole_3",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_a_hole_4",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_b_hole_3",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_b_hole_4",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
           }
         ],
         "connector": {
@@ -526,7 +664,13 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2",
+                "mount_a_hole_3",
+                "mount_a_hole_4"
+              ]
             },
             {
               "frame": "mount_b",
@@ -539,7 +683,13 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2",
+                "mount_b_hole_3",
+                "mount_b_hole_4"
+              ]
             }
           ]
         }
@@ -577,6 +727,11 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.4 mm"
           }
         ],
         "connector": {
@@ -620,7 +775,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -931,6 +1089,18 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.907 mm",
+            "length": "9.936 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "8.907 mm",
+            "length": "9.936 mm"
           }
         ],
         "connector": {
@@ -969,7 +1139,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2"
+              ]
             }
           ],
           "machining": [
@@ -1013,6 +1187,16 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.5 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "8.5 mm"
           }
         ],
         "connector": {
@@ -1051,7 +1235,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2"
+              ]
             }
           ],
           "machining": [
@@ -1886,6 +2074,12 @@
           {
             "name": "mount_b",
             "kind": "slot"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "6 mm",
+            "length": "6.928 mm"
           }
         ],
         "connector": {
@@ -1916,7 +2110,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M5x35"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ],
           "machining": [
@@ -4085,6 +4282,9 @@
       "preview": "previews/hex-bar-sw19-bore10.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "length": {
           "parameter": "L",
           "min": "10 mm",
@@ -4114,6 +4314,7 @@
           "size": "SW19"
         }
       },
+      "not_sectioned": true,
       "description": "2 sizes, 42 mm to 77 mm."
     },
     {
@@ -4128,6 +4329,9 @@
       "preview": "previews/hex-bar-sw19-bore8.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "length": {
           "parameter": "L",
           "min": "10 mm",
@@ -4155,7 +4359,8 @@
           "kind": "shaft",
           "size": "SW19"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "hex-bar-sw19-m8",
@@ -4169,6 +4374,9 @@
       "preview": "previews/hex-bar-sw19-m8.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "length": {
           "parameter": "L",
           "min": "10 mm",
@@ -4198,6 +4406,7 @@
           "size": "SW19"
         }
       },
+      "not_sectioned": true,
       "description": "2 sizes, 77 mm to 80 mm."
     },
     {
@@ -4212,6 +4421,9 @@
       "preview": "previews/axle-hex-sw19-118-d11.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "shaft",
@@ -4222,7 +4434,8 @@
           "kind": "shaft",
           "size": "SW19"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "axle-hex-sw19-118-m8",
@@ -4246,7 +4459,8 @@
           "kind": "shaft",
           "size": "SW19"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "hex-spacer-sw19",
@@ -4348,6 +4562,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "4 sizes, M4 to M8."
     },
     {
@@ -4375,6 +4590,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "4 sizes, M4 to M8."
     },
     {
@@ -4402,6 +4618,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "5 sizes, M3 to M8."
     },
     {
@@ -4429,6 +4646,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "1 sizes, M4 to M4."
     },
     {
@@ -4455,7 +4673,8 @@
             "kind": "slot"
           }
         ]
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "t-block-i8",
@@ -4481,7 +4700,8 @@
             "kind": "slot"
           }
         ]
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "square-nut-o",
@@ -4493,6 +4713,7 @@
       "part_number": "SLOTONM6",
       "supplier_url": "https://www.motedis.com/en/Square-nut-type-O-M6",
       "preview": "previews/square-nut-o.png",
+      "not_sectioned": true,
       "description": "3 sizes, M5 to M8."
     },
     {
@@ -4505,6 +4726,7 @@
       "part_number": "SLOTSWBM6",
       "supplier_url": "https://www.motedis.com/en/Square-nut-with-spring-type-O-M6",
       "preview": "previews/square-nut-o-spring.png",
+      "not_sectioned": true,
       "description": "2 sizes, M6 to M8."
     },
     {
@@ -4518,6 +4740,7 @@
       "part_number": "FNM8",
       "supplier_url": "https://www.motedis.com/en/Flange-nut-M8",
       "preview": "previews/flange-nut-din6923.png",
+      "not_sectioned": true,
       "description": "2 sizes, M6 to M8."
     },
     {
@@ -4544,7 +4767,8 @@
             "kind": "slot"
           }
         ]
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "hammer-screw-b10-m8x25",
@@ -4571,6 +4795,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "2 sizes, Plain to Caulked."
     },
     {
@@ -4597,7 +4822,8 @@
             "kind": "slot"
           }
         ]
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "central-screw-m12x30-sw8-b10",
@@ -4618,7 +4844,8 @@
           }
         ],
         "frames": []
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "central-screw-m12x30-t50-b10",
@@ -4639,7 +4866,8 @@
           }
         ],
         "frames": []
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "self-forming-screw-s12x30-b10",
@@ -4660,7 +4888,8 @@
           }
         ],
         "frames": []
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "self-forming-screw-s7x25-i8",
@@ -4681,7 +4910,8 @@
           }
         ],
         "frames": []
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "auto-connector-screw-m4x30-i5",
@@ -4702,7 +4932,8 @@
           }
         ],
         "frames": []
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "auto-connector-screw-m4x35-i5",
@@ -4723,7 +4954,8 @@
           }
         ],
         "frames": []
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "shut-off-connector-screw-m4x40-i5",
@@ -4744,7 +4976,8 @@
           }
         ],
         "frames": []
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "ball-bearing-623",
@@ -5788,6 +6021,56 @@
       }
     },
     {
+      "id": "hinge-concealed-35",
+      "path": "cabinet-hardware/hinge-concealed-35.mitcad",
+      "category": "cabinet-hardware",
+      "name": "Concealed cup hinge 35 mm",
+      "description": "A concealed (cup) hinge for a cabinet door: a 35 mm cup bored C deep into the door's back (z = 0 the door's back face, the cup below it), an arm A long along +X to the side, and a plate on the cabinet's side, taller by the crank K of a half overlay or inset door. Its mount frame door is the cup's centre on the door's back, z into the door, x along the arm: Casework places it there.",
+      "keywords": [
+        "hinge",
+        "cup hinge",
+        "concealed hinge",
+        "cabinet",
+        "door",
+        "woodwork"
+      ],
+      "designation": "Concealed hinge 35 mm {Overlay}",
+      "preview": "previews/hinge-concealed-35.png"
+    },
+    {
+      "id": "hinge-butt",
+      "path": "cabinet-hardware/hinge-butt.mitcad",
+      "category": "cabinet-hardware",
+      "name": "Butt hinge",
+      "description": "A butt hinge for a box's lid or a small door: two leaves B wide and T thick, L long along +X, either side of the knuckle of diameter P on the X axis.",
+      "keywords": [
+        "hinge",
+        "butt hinge",
+        "box",
+        "lid",
+        "woodwork"
+      ],
+      "designation": "Butt hinge {Length}",
+      "preview": "previews/hinge-butt.png"
+    },
+    {
+      "id": "drawer-slide-ball-bearing",
+      "path": "cabinet-hardware/drawer-slide-ball-bearing.mitcad",
+      "category": "cabinet-hardware",
+      "name": "Ball-bearing drawer slide",
+      "description": "A full-extension ball-bearing drawer slide, closed: the cabinet member L long along +X, H high, against the cabinet's side at y = 0, and the drawer member beside it, together T thick (the room Casework leaves for a slide on each side of a drawer, 12.7 mm). Its mount frame side is the cabinet member's outer face at its front end, 22.5 mm up, z towards the cabinet's side, x along the slide: Casework places it there.",
+      "keywords": [
+        "drawer slide",
+        "drawer runner",
+        "ball bearing",
+        "full extension",
+        "cabinet",
+        "drawer"
+      ],
+      "designation": "Drawer slide {Length}",
+      "preview": "previews/drawer-slide-ball-bearing.png"
+    },
+    {
       "id": "cap20x20-i5",
       "path": "caps/cap20x20-i5.mitcad",
       "category": "caps",
@@ -6494,6 +6777,18 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "5.2 mm",
+            "length": "6.991 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "5.2 mm",
+            "length": "6.991 mm"
           }
         ],
         "connector": {
@@ -6524,7 +6819,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M4x8"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -6537,7 +6835,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M4x8"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -6570,6 +6871,18 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "9.49 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "9.49 mm"
           }
         ],
         "connector": {
@@ -6600,7 +6913,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M6x12"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -6613,7 +6929,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M6x12"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -6646,6 +6965,18 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "9.084 mm",
+            "length": "20.692 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "9.084 mm",
+            "length": "20.692 mm"
           }
         ],
         "connector": {
@@ -6676,7 +7007,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -6689,7 +7023,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -6722,6 +7059,12 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.907 mm",
+            "length": "9.436 mm"
           }
         ],
         "connector": {
@@ -6755,7 +7098,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x12"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ],
           "machining": [
@@ -6799,6 +7145,11 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.5 mm"
           }
         ],
         "connector": {
@@ -6837,7 +7188,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ],
           "machining": [
@@ -6934,6 +7288,12 @@
           {
             "name": "mount_b",
             "kind": "slot"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "5 mm",
+            "length": "5.774 mm"
           }
         ],
         "connector": {
@@ -6964,7 +7324,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M5x35"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ],
           "machining": [
@@ -7225,6 +7588,9 @@
       "preview": "previews/lplate58-30.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -7245,6 +7611,21 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "6.5 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "6.5 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "6.5 mm"
           }
         ],
         "connector": {
@@ -7274,7 +7655,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M6x10"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2"
+              ]
             },
             {
               "frame": "mount_b",
@@ -7287,7 +7672,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M6x10"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -7305,6 +7693,9 @@
       "preview": "previews/tplate58-20.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -7325,6 +7716,31 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "5.5 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "5.5 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "5.5 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "5.5 mm"
+          },
+          {
+            "name": "mount_b_hole_3",
+            "kind": "hole",
+            "diameter": "5.5 mm"
           }
         ],
         "connector": {
@@ -7354,7 +7770,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M5x8"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2"
+              ]
             },
             {
               "frame": "mount_b",
@@ -7367,7 +7787,12 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M5x8"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2",
+                "mount_b_hole_3"
+              ]
             }
           ]
         }
@@ -7400,6 +7825,18 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "5.2 mm",
+            "length": "6.991 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "5.2 mm",
+            "length": "6.991 mm"
           }
         ],
         "connector": {
@@ -7430,7 +7867,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M5x10"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -7443,7 +7883,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M5x10"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -7476,6 +7919,30 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "5.2 mm",
+            "length": "8.972 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "5.2 mm",
+            "length": "9 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "5.2 mm",
+            "length": "8.972 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "5.2 mm",
+            "length": "9 mm"
           }
         ],
         "connector": {
@@ -7506,7 +7973,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M4x8"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2"
+              ]
             },
             {
               "frame": "mount_b",
@@ -7519,7 +7990,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M4x8"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2"
+              ]
             }
           ]
         }
@@ -7552,6 +8027,30 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "4.5 mm",
+            "length": "9.05 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "4.5 mm",
+            "length": "9.58 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "4.5 mm",
+            "length": "9.05 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "4.5 mm",
+            "length": "9.58 mm"
           }
         ],
         "connector": {
@@ -7582,7 +8081,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M5x10"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2"
+              ]
             },
             {
               "frame": "mount_b",
@@ -7595,7 +8098,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M5x10"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2"
+              ]
             }
           ]
         }
@@ -7628,6 +8135,18 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "9.49 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "6.4 mm",
+            "length": "9.49 mm"
           }
         ],
         "connector": {
@@ -7658,7 +8177,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M6x12"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -7671,7 +8193,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M6x12"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -7704,6 +8229,30 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "6.2 mm",
+            "length": "15.454 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "6.2 mm",
+            "length": "11 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "6.2 mm",
+            "length": "15.454 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "6.2 mm",
+            "length": "11 mm"
           }
         ],
         "connector": {
@@ -7734,7 +8283,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M6x12"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2"
+              ]
             },
             {
               "frame": "mount_b",
@@ -7747,7 +8300,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M6x12"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2"
+              ]
             }
           ]
         }
@@ -7780,6 +8337,30 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "9.052 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "9.052 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "9.052 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "9.052 mm",
+            "length": "20 mm"
           }
         ],
         "connector": {
@@ -7810,7 +8391,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2"
+              ]
             },
             {
               "frame": "mount_b",
@@ -7823,7 +8408,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2"
+              ]
             }
           ]
         }
@@ -7856,6 +8445,18 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "9.038 mm",
+            "length": "20.726 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.658 mm",
+            "length": "20.536 mm"
           }
         ],
         "connector": {
@@ -7886,7 +8487,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -7899,7 +8503,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -7932,6 +8539,30 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20 mm"
           }
         ],
         "connector": {
@@ -7962,7 +8593,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2"
+              ]
             },
             {
               "frame": "mount_b",
@@ -7975,7 +8610,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2"
+              ]
             }
           ]
         }
@@ -8008,6 +8647,18 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "9.3 mm",
+            "length": "18.5 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "9.3 mm",
+            "length": "18.5 mm"
           }
         ],
         "connector": {
@@ -8038,7 +8689,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -8051,7 +8705,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -8084,6 +8741,30 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "22.929 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "22.124 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "22.929 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "22.124 mm"
           }
         ],
         "connector": {
@@ -8114,7 +8795,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2"
+              ]
             },
             {
               "frame": "mount_b",
@@ -8127,7 +8812,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2"
+              ]
             }
           ]
         }
@@ -8160,6 +8849,54 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "21.929 mm"
+          },
+          {
+            "name": "mount_a_hole_2",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20.823 mm"
+          },
+          {
+            "name": "mount_a_hole_3",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "21.124 mm"
+          },
+          {
+            "name": "mount_a_hole_4",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "21.124 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "21.929 mm"
+          },
+          {
+            "name": "mount_b_hole_2",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "20.823 mm"
+          },
+          {
+            "name": "mount_b_hole_3",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "21.124 mm"
+          },
+          {
+            "name": "mount_b_hole_4",
+            "kind": "hole",
+            "diameter": "9 mm",
+            "length": "21.124 mm"
           }
         ],
         "connector": {
@@ -8190,7 +8927,13 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1",
+                "mount_a_hole_2",
+                "mount_a_hole_3",
+                "mount_a_hole_4"
+              ]
             },
             {
               "frame": "mount_b",
@@ -8203,7 +8946,13 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1",
+                "mount_b_hole_2",
+                "mount_b_hole_3",
+                "mount_b_hole_4"
+              ]
             }
           ]
         }
@@ -8260,6 +9009,9 @@
       "preview": "previews/collar-flat-8-d25.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "bore",
@@ -8288,6 +9040,9 @@
       "preview": "previews/collar-flat-10-d25.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "bore",
@@ -13571,6 +14326,9 @@
       "preview": "previews/slewing-plate-60-aluminium.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "bearing",
@@ -13886,6 +14644,9 @@
       "preview": "previews/axle-hex-sw19-165.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "end_a",
@@ -13903,7 +14664,8 @@
         "linear": {
           "kind": "shaft"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "belt-tensor-htd-5m-wedge",
@@ -14999,6 +15761,9 @@
       "preview": "previews/nut-8x1-5-red-bronze-with-aluminium-housing.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "bore",
@@ -15123,6 +15888,9 @@
       "preview": "previews/nut-12x3-red-bronze-with-aluminium-housing.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "bore",
@@ -15187,6 +15955,9 @@
       "preview": "previews/nut-12x6p3-red-bronze-with-aluminium-housing.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "bore",
@@ -15221,6 +15992,9 @@
       "preview": "previews/nut-16x4-red-bronze-with-aluminium-housing.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "bore",
@@ -15870,6 +16644,9 @@
       "preview": "previews/nut-tr8x1-5-hexagonal-aluminium-beta.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "bore",
@@ -15900,6 +16677,9 @@
       "preview": "previews/nut-tr10x3-hexagonal-aluminium-beta.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "bore",
@@ -15930,6 +16710,9 @@
       "preview": "previews/nut-tr12x3-jsrm-with-aluminium-housing.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "frames": [
           {
             "name": "bore",
@@ -15993,7 +16776,8 @@
           "lead": "1.5 mm",
           "pitch": "1.5 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "screw-tr10x2",
@@ -16036,7 +16820,8 @@
           "lead": "2 mm",
           "pitch": "2 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "screw-tr10x4p2",
@@ -16079,7 +16864,8 @@
           "lead": "4 mm",
           "pitch": "2 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "screw-tr12x3",
@@ -16122,7 +16908,8 @@
           "lead": "3 mm",
           "pitch": "3 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "screw-tr12x6p3",
@@ -16165,7 +16952,8 @@
           "lead": "6 mm",
           "pitch": "3 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "screw-tr16x4",
@@ -16208,7 +16996,8 @@
           "lead": "4 mm",
           "pitch": "4 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "threaded-rod-m5",
@@ -16251,7 +17040,8 @@
           "lead": "0.8 mm",
           "pitch": "0.8 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "threaded-rod-m6",
@@ -16289,7 +17079,8 @@
           "lead": "1 mm",
           "pitch": "1 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "threaded-rod-m8",
@@ -16327,7 +17118,8 @@
           "lead": "1.25 mm",
           "pitch": "1.25 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "threaded-rod-m10",
@@ -16365,7 +17157,8 @@
           "lead": "1.5 mm",
           "pitch": "1.5 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "threaded-rod-m12",
@@ -16403,7 +17196,8 @@
           "lead": "1.75 mm",
           "pitch": "1.75 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "bar-hex-sw19",
@@ -16417,6 +17211,9 @@
       "preview": "previews/bar-hex-sw19.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "length": {
           "parameter": "L",
           "min": "10 mm",
@@ -16445,6 +17242,7 @@
           "kind": "shaft"
         }
       },
+      "not_sectioned": true,
       "description": "3 sizes, 1980 to 250."
     },
     {
@@ -16484,7 +17282,8 @@
         "linear": {
           "kind": "shaft"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "shaft-h6-6",
@@ -16526,7 +17325,8 @@
           "kind": "shaft",
           "size": "6 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "shaft-h6-8",
@@ -16568,7 +17368,8 @@
           "kind": "shaft",
           "size": "8 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "shaft-h6-10",
@@ -16610,7 +17411,8 @@
           "kind": "shaft",
           "size": "10 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "shaft-h6-12",
@@ -16652,7 +17454,8 @@
           "kind": "shaft",
           "size": "12 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "shaft-h6-16",
@@ -16694,7 +17497,8 @@
           "kind": "shaft",
           "size": "16 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "shaft-h6-20",
@@ -16736,7 +17540,8 @@
           "kind": "shaft",
           "size": "20 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "shaft-h6-25",
@@ -16778,7 +17583,8 @@
           "kind": "shaft",
           "size": "25 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "steel-angle-20",
@@ -16812,6 +17618,16 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "5.5 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "5.5 mm"
           }
         ],
         "connector": {
@@ -16842,7 +17658,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M5x8"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -16855,7 +17674,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M5x8"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -16889,6 +17711,16 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "6.5 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "6.5 mm"
           }
         ],
         "connector": {
@@ -16919,7 +17751,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M6x12"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -16932,7 +17767,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M6x12"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -16966,6 +17804,16 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "8.5 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.5 mm"
           }
         ],
         "connector": {
@@ -16996,7 +17844,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -17009,7 +17860,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -17043,6 +17897,16 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "8.5 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.5 mm"
           }
         ],
         "connector": {
@@ -17073,7 +17937,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -17086,7 +17953,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -17120,6 +17990,16 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "8.4 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.4 mm"
           }
         ],
         "connector": {
@@ -17150,7 +18030,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -17163,7 +18046,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -17201,6 +18087,21 @@
           {
             "name": "mount_c",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "8.4 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.4 mm"
+          },
+          {
+            "name": "mount_c_hole_1",
+            "kind": "hole",
+            "diameter": "8.4 mm"
           }
         ],
         "connector": {
@@ -17231,7 +18132,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -17244,7 +18148,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             },
             {
               "frame": "mount_c",
@@ -17257,7 +18164,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_c_hole_1"
+              ]
             }
           ]
         }
@@ -17290,6 +18200,16 @@
           {
             "name": "mount_b",
             "kind": "face"
+          },
+          {
+            "name": "mount_a_hole_1",
+            "kind": "hole",
+            "diameter": "8.4 mm"
+          },
+          {
+            "name": "mount_b_hole_1",
+            "kind": "hole",
+            "diameter": "8.4 mm"
           }
         ],
         "connector": {
@@ -17320,7 +18240,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_a_hole_1"
+              ]
             },
             {
               "frame": "mount_b",
@@ -17333,7 +18256,10 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_b_hole_1"
+              ]
             }
           ]
         }
@@ -18929,6 +19855,16 @@
             "name": "axle",
             "kind": "bore",
             "diameter": "12 mm"
+          },
+          {
+            "name": "mount_hole_1",
+            "kind": "hole",
+            "diameter": "8.5 mm"
+          },
+          {
+            "name": "mount_hole_2",
+            "kind": "hole",
+            "diameter": "8.5 mm"
           }
         ],
         "connector": {
@@ -18954,7 +19890,11 @@
                 "library": "mitcad-parts",
                 "component": "iso4762",
                 "config": "M8x16"
-              }
+              },
+              "frames": [
+                "mount_hole_1",
+                "mount_hole_2"
+              ]
             }
           ]
         }
@@ -19357,6 +20297,9 @@
       "preview": "previews/base-plate-castor-60-s8.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -19404,6 +20347,9 @@
       "preview": "previews/base-plate-castor-80-s8.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -19451,6 +20397,9 @@
       "preview": "previews/transport-plate-30x60-b8-m12.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -19506,6 +20455,9 @@
       "preview": "previews/transport-plate-30x60-b8-m8.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -19561,6 +20513,9 @@
       "preview": "previews/transport-plate-30x60-i6-m12.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -19616,6 +20571,9 @@
       "preview": "previews/transport-plate-30x60-i6-m8.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -19830,7 +20788,8 @@
             "kind": "slot"
           }
         ]
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "square-nut-spring-s8-m5",
@@ -19860,7 +20819,8 @@
             "kind": "slot"
           }
         ]
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "tnut-b6",
@@ -19887,6 +20847,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "3 sizes, M3 to M5."
     },
     {
@@ -19914,6 +20875,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "3 sizes, M4 to M6."
     },
     {
@@ -19941,6 +20903,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "3 sizes, M4 to M6."
     },
     {
@@ -19968,6 +20931,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "3 sizes, M4 to M6."
     },
     {
@@ -19995,6 +20959,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "4 sizes, M4 to M8."
     },
     {
@@ -20022,6 +20987,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "3 sizes, M3 to M5."
     },
     {
@@ -20049,6 +21015,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "3 sizes, M3 to M5."
     },
     {
@@ -20076,6 +21043,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "4 sizes, M3 to M6."
     },
     {
@@ -20103,6 +21071,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "4 sizes, M4 to M8."
     },
     {
@@ -20130,6 +21099,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "4 sizes, M4 to M8."
     },
     {
@@ -20157,6 +21127,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "description": "1 sizes, M5 to M5."
     },
     {
@@ -20228,6 +21199,9 @@
       "preview": "previews/panel-alu-4.png",
       "build": {
         "role": "panel",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -20404,6 +21378,9 @@
       "preview": "previews/plate18x40-20.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -20484,6 +21461,9 @@
       "preview": "previews/plate20x40-20.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -20564,6 +21544,9 @@
       "preview": "previews/plate20x60-20.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -20644,6 +21627,9 @@
       "preview": "previews/plate20x80-20.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -20789,6 +21775,21 @@
               }
             }
           ]
+        },
+        "material": {
+          "density": 2700
+        },
+        "rows": {
+          "Aluminium": {
+            "material": {
+              "density": 2700
+            }
+          },
+          "Steel": {
+            "material": {
+              "density": 7850
+            }
+          }
         }
       },
       "description": "2 sizes, Aluminium to Steel."
@@ -20805,6 +21806,9 @@
       "preview": "previews/plate30x90-30.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -20885,6 +21889,9 @@
       "preview": "previews/plate30x120-30.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -20965,6 +21972,9 @@
       "preview": "previews/plate34x74-40.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -21045,6 +22055,9 @@
       "preview": "previews/plate40x120-40.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -21125,6 +22138,9 @@
       "preview": "previews/plate40x160-40.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -21205,6 +22221,9 @@
       "preview": "previews/plate39x84-45.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -21280,6 +22299,9 @@
       "preview": "previews/plate-double38x78-20.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -21360,6 +22382,9 @@
       "preview": "previews/plate-double58x118-30.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -21440,6 +22465,9 @@
       "preview": "previews/plate-double78x156-40-t5.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -21600,6 +22628,9 @@
       "preview": "previews/plate-square38-20.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -21680,6 +22711,9 @@
       "preview": "previews/plate-square58-30.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -21840,6 +22874,9 @@
       "preview": "previews/plate-square76-40-t5.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -22075,6 +23112,9 @@
       "preview": "previews/lplate38-20.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -22220,6 +23260,21 @@
               }
             }
           ]
+        },
+        "material": {
+          "density": 7850
+        },
+        "rows": {
+          "Steel": {
+            "material": {
+              "density": 7850
+            }
+          },
+          "Aluminium": {
+            "material": {
+              "density": 2700
+            }
+          }
         }
       },
       "description": "2 sizes, Steel to Aluminium."
@@ -22316,6 +23371,9 @@
       "preview": "previews/lplate88-30.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -22396,6 +23454,9 @@
       "preview": "previews/lplate118-30.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -22476,6 +23537,9 @@
       "preview": "previews/lplate76-40-t5.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -22636,6 +23700,9 @@
       "preview": "previews/lplate116-40-t5.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -22876,6 +23943,9 @@
       "preview": "previews/lplate84-45-t5.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -23026,6 +24096,9 @@
       "preview": "previews/lplate129-45.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -23101,6 +24174,9 @@
       "preview": "previews/lplate174-45.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -23256,6 +24332,9 @@
       "preview": "previews/tplate78-20.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -23336,6 +24415,9 @@
       "preview": "previews/tplate88-30.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -23497,6 +24579,9 @@
       "preview": "previews/tplate116-40-t5.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -23817,6 +24902,9 @@
       "preview": "previews/tplate200x160-40.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -23898,6 +24986,9 @@
       "preview": "previews/tplate129-45.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -23973,6 +25064,9 @@
       "preview": "previews/tplate174-45.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -24048,6 +25142,9 @@
       "preview": "previews/tplate75-alu.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -24130,6 +25227,9 @@
       "preview": "previews/tplate-rig120x200.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -24211,6 +25311,9 @@
       "preview": "previews/tplate-rig160x120.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -24292,6 +25395,9 @@
       "preview": "previews/tplate-rig160x160.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -24373,6 +25479,9 @@
       "preview": "previews/tplate-rig160x200.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -24454,6 +25563,9 @@
       "preview": "previews/plate-rig40x120-t10.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -24614,6 +25726,9 @@
       "preview": "previews/xplate120x70-20.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -24695,6 +25810,9 @@
       "preview": "previews/xplate184x104-40.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -24852,6 +25970,21 @@
               }
             }
           ]
+        },
+        "material": {
+          "density": 7850
+        },
+        "rows": {
+          "Steel": {
+            "material": {
+              "density": 7850
+            }
+          },
+          "Aluminium": {
+            "material": {
+              "density": 2700
+            }
+          }
         }
       },
       "description": "2 sizes, Steel to Aluminium."
@@ -24868,6 +26001,9 @@
       "preview": "previews/pivot-plate185-40-45-t5.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -25040,6 +26176,9 @@
       "preview": "previews/plate-l90-36x240-40.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -25120,6 +26259,9 @@
       "preview": "previews/plate-45g-8hole-40.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -25202,6 +26344,9 @@
       "preview": "previews/bracket40-i8-alu.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -25337,6 +26482,9 @@
       "preview": "previews/bracket20-alu.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -25419,6 +26567,9 @@
       "preview": "previews/bracket30-alu.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -25553,6 +26704,9 @@
       "preview": "previews/joint-plate30x60-v1.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -25612,6 +26766,9 @@
       "preview": "previews/joint-plate40x80-v1.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -25672,6 +26829,9 @@
       "preview": "previews/joint-plate180-40.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -25881,6 +27041,21 @@
               "to": "slot"
             }
           ]
+        },
+        "material": {
+          "density": 2700
+        },
+        "rows": {
+          "Aluminium": {
+            "material": {
+              "density": 2700
+            }
+          },
+          "Steel": {
+            "material": {
+              "density": 7850
+            }
+          }
         }
       },
       "description": "2 sizes, Aluminium to Steel."
@@ -25897,6 +27072,9 @@
       "preview": "previews/motor-plate-easy-rider-nema.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -26132,7 +27310,38 @@
       "supplier": "Motedis",
       "part_number": "LP50211",
       "supplier_url": "https://www.motedis.com/en/Plate-engine-mount-NEMA-23-0DEG-M8-30-short-t5mm",
-      "preview": "previews/motor-plate-nema23-0-short.png"
+      "preview": "previews/motor-plate-nema23-0-short.png",
+      "build": {
+        "role": "connector",
+        "material": {
+          "density": 2700
+        },
+        "systems": [
+          {
+            "type": "B",
+            "slot": 8,
+            "grid": 30
+          }
+        ],
+        "frames": [
+          {
+            "name": "mount",
+            "kind": "face"
+          }
+        ],
+        "connector": {
+          "junctions": [
+            "surface"
+          ],
+          "space": "outer",
+          "mates": [
+            {
+              "frame": "mount",
+              "to": "slot"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "leadscrew-plate60-t5",
@@ -26180,6 +27389,21 @@
               "to": "slot"
             }
           ]
+        },
+        "material": {
+          "density": 2700
+        },
+        "rows": {
+          "Aluminium": {
+            "material": {
+              "density": 2700
+            }
+          },
+          "Steel": {
+            "material": {
+              "density": 7850
+            }
+          }
         }
       },
       "description": "2 sizes, Aluminium to Steel."
@@ -26194,7 +27418,43 @@
       "supplier": "Motedis",
       "part_number": "LP10206",
       "supplier_url": "https://www.motedis.com/en/Trapezoidal-screw-nut-8x15-Mounting-plate-Alu-lasered-t5mm",
-      "preview": "previews/trapezoidal-nut-plate-8x15.png"
+      "preview": "previews/trapezoidal-nut-plate-8x15.png",
+      "build": {
+        "role": "connector",
+        "material": {
+          "density": 2700
+        },
+        "systems": [
+          {
+            "type": "I",
+            "slot": 5,
+            "grid": 20
+          },
+          {
+            "type": "B",
+            "slot": 6,
+            "grid": 20
+          }
+        ],
+        "frames": [
+          {
+            "name": "mount",
+            "kind": "face"
+          }
+        ],
+        "connector": {
+          "junctions": [
+            "surface"
+          ],
+          "space": "outer",
+          "mates": [
+            {
+              "frame": "mount",
+              "to": "slot"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "plate-x-axle-rear-t6",
@@ -26208,6 +27468,9 @@
       "preview": "previews/plate-x-axle-rear-t6.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -26393,6 +27656,21 @@
               "to": "slot"
             }
           ]
+        },
+        "material": {
+          "density": 2700
+        },
+        "rows": {
+          "Aluminium": {
+            "material": {
+              "density": 2700
+            }
+          },
+          "Steel": {
+            "material": {
+              "density": 7850
+            }
+          }
         }
       },
       "description": "2 sizes, Aluminium to Steel."
@@ -26409,6 +27687,9 @@
       "preview": "previews/monitor-mount-universal-vesa75-400.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "I",
@@ -26454,6 +27735,9 @@
       "preview": "previews/monitor-mount-universal-vesa75-100.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 2700
+        },
         "systems": [
           {
             "type": "B",
@@ -26495,7 +27779,43 @@
       "supplier": "Motedis",
       "part_number": "LP50132SB",
       "supplier_url": "https://www.motedis.com/en/VESA-Adaptor-Extension-Plate-for-TV-LCD-400-200-100-mm-t3mm-STEEL",
-      "preview": "previews/vesa-adaptor-400-t3-steel.png"
+      "preview": "previews/vesa-adaptor-400-t3-steel.png",
+      "build": {
+        "role": "connector",
+        "material": {
+          "density": 7850
+        },
+        "systems": [
+          {
+            "type": "I",
+            "slot": 8,
+            "grid": 40
+          },
+          {
+            "type": "B",
+            "slot": 10,
+            "grid": 40
+          }
+        ],
+        "frames": [
+          {
+            "name": "mount",
+            "kind": "face"
+          }
+        ],
+        "connector": {
+          "junctions": [
+            "surface"
+          ],
+          "space": "outer",
+          "mates": [
+            {
+              "frame": "mount",
+              "to": "slot"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "vesa-adaptor-400-t5",
@@ -26506,7 +27826,43 @@
       "supplier": "Motedis",
       "part_number": "LP50132",
       "supplier_url": "https://www.motedis.com/en/VESA-Adaptor-Extension-Plate-for-TV-LCD-400-200-100-mm-t5mm",
-      "preview": "previews/vesa-adaptor-400-t5.png"
+      "preview": "previews/vesa-adaptor-400-t5.png",
+      "build": {
+        "role": "connector",
+        "material": {
+          "density": 2700
+        },
+        "systems": [
+          {
+            "type": "I",
+            "slot": 8,
+            "grid": 40
+          },
+          {
+            "type": "B",
+            "slot": 10,
+            "grid": 40
+          }
+        ],
+        "frames": [
+          {
+            "name": "mount",
+            "kind": "face"
+          }
+        ],
+        "connector": {
+          "junctions": [
+            "surface"
+          ],
+          "space": "outer",
+          "mates": [
+            {
+              "frame": "mount",
+              "to": "slot"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "plate-adjustable-foot-m12",
@@ -26520,6 +27876,9 @@
       "preview": "previews/plate-adjustable-foot-m12.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 7850
+        },
         "systems": [
           {
             "type": "I",
@@ -26745,6 +28104,9 @@
       "preview": "previews/steering-bracket-ft-base.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 7850
+        },
         "systems": [
           {
             "type": "I",
@@ -26789,6 +28151,9 @@
       "preview": "previews/steering-plate-universal.png",
       "build": {
         "role": "connector",
+        "material": {
+          "density": 7850
+        },
         "systems": [
           {
             "type": "I",
@@ -26865,6 +28230,47 @@
       "part_number": "LP50120",
       "supplier_url": "https://www.motedis.com/en/Lab-plate-raster-20-30-t5mm-Laser-cut",
       "preview": "previews/lab-plate-raster-20-30.png",
+      "build": {
+        "role": "connector",
+        "material": {
+          "density": 2700
+        },
+        "systems": [
+          {
+            "type": "B",
+            "slot": 6,
+            "grid": 20
+          },
+          {
+            "type": "I",
+            "slot": 6,
+            "grid": 30
+          },
+          {
+            "type": "B",
+            "slot": 8,
+            "grid": 30
+          }
+        ],
+        "frames": [
+          {
+            "name": "mount",
+            "kind": "face"
+          }
+        ],
+        "connector": {
+          "junctions": [
+            "surface"
+          ],
+          "space": "outer",
+          "mates": [
+            {
+              "frame": "mount",
+              "to": "slot"
+            }
+          ]
+        }
+      },
       "description": "2 sizes, Raw to Black."
     },
     {
@@ -26955,7 +28361,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27022,7 +28431,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27080,19 +28492,11 @@
             "kind": "slot"
           },
           {
-            "name": "slot_x+_3",
-            "kind": "slot"
-          },
-          {
             "name": "slot_x-_1",
             "kind": "slot"
           },
           {
             "name": "slot_x-_2",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x-_3",
             "kind": "slot"
           },
           {
@@ -27103,7 +28507,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27157,7 +28564,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27215,7 +28625,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27273,7 +28686,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27335,7 +28751,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27393,7 +28812,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27461,7 +28883,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27527,7 +28952,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27593,7 +29021,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27661,22 +29092,17 @@
             "kind": "slot"
           },
           {
-            "name": "slot_y+_3",
-            "kind": "slot"
-          },
-          {
             "name": "slot_y-_1",
             "kind": "slot"
           },
           {
             "name": "slot_y-_2",
             "kind": "slot"
-          },
-          {
-            "name": "slot_y-_3",
-            "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27743,22 +29169,17 @@
             "kind": "slot"
           },
           {
-            "name": "slot_y+_3",
-            "kind": "slot"
-          },
-          {
             "name": "slot_y-_1",
             "kind": "slot"
           },
           {
             "name": "slot_y-_2",
             "kind": "slot"
-          },
-          {
-            "name": "slot_y-_3",
-            "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27847,7 +29268,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -27906,19 +29330,11 @@
             "kind": "slot"
           },
           {
-            "name": "slot_x+_3",
-            "kind": "slot"
-          },
-          {
             "name": "slot_x-_1",
             "kind": "slot"
           },
           {
             "name": "slot_x-_2",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x-_3",
             "kind": "slot"
           },
           {
@@ -27930,22 +29346,17 @@
             "kind": "slot"
           },
           {
-            "name": "slot_y+_3",
-            "kind": "slot"
-          },
-          {
             "name": "slot_y-_1",
             "kind": "slot"
           },
           {
             "name": "slot_y-_2",
             "kind": "slot"
-          },
-          {
-            "name": "slot_y-_3",
-            "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28003,7 +29414,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28070,7 +29484,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28128,7 +29545,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28204,7 +29624,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28280,7 +29703,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28341,7 +29767,95 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
+      }
+    },
+    {
+      "id": "p40x40-b6",
+      "path": "profiles/p40x40-b6.mitcad",
+      "category": "profiles",
+      "name": "Profile 40x40 B-type slot 6",
+      "designation": "Profile 40x40 B6 L={L}",
+      "supplier": "Motedis",
+      "part_number": "40x40 nut 6",
+      "supplier_url": "https://www.motedis.com/en/Profile-40x40-B-type-slot-6",
+      "preview": "previews/p40x40-b6.png",
+      "build": {
+        "role": "profile",
+        "system": {
+          "type": "B",
+          "slot": 6,
+          "grid": 20
+        },
+        "length": {
+          "parameter": "L",
+          "min": "50 mm",
+          "max": "1980 mm",
+          "stock": [
+            "1980 mm",
+            "1500 mm",
+            "1000 mm"
+          ],
+          "default": "1000 mm"
+        },
+        "section": {
+          "width": "40 mm",
+          "height": "40 mm"
+        },
+        "slot": {
+          "depth": "5.5 mm",
+          "opening": "6.2 mm",
+          "inner_width": "12 mm"
+        },
+        "mass_per_metre": "1.25 kg",
+        "frames": [
+          {
+            "name": "end_a",
+            "kind": "end"
+          },
+          {
+            "name": "end_b",
+            "kind": "end"
+          },
+          {
+            "name": "slot_x+_1",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_x+_2",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_x-_1",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_x-_2",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_y+_1",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_y+_2",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_y-_1",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_y-_2",
+            "kind": "slot"
+          }
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28424,7 +29938,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28478,7 +29995,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28534,7 +30054,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28586,7 +30109,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28644,7 +30170,10 @@
             "name": "slot_x-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28702,7 +30231,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28764,7 +30296,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28831,7 +30366,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28889,7 +30427,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -28949,7 +30490,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29007,7 +30551,10 @@
             "name": "slot_x-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29082,7 +30629,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29141,7 +30691,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29200,7 +30753,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29280,7 +30836,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29363,7 +30922,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29444,7 +31006,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29510,7 +31075,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29568,7 +31136,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29630,7 +31201,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29692,7 +31266,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29764,7 +31341,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29824,7 +31404,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29898,7 +31481,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -29984,7 +31570,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30071,7 +31660,10 @@
             "name": "slot_y-_3",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30181,7 +31773,81 @@
             "name": "slot_y-_4",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
+      }
+    },
+    {
+      "id": "p40x10-i5",
+      "path": "profiles/p40x10-i5.mitcad",
+      "category": "profiles",
+      "name": "Profile 40x10 I-type slot 5",
+      "designation": "Profile 40x10 I5 L={L}",
+      "supplier": "Motedis",
+      "part_number": "10x40 nut 5",
+      "supplier_url": "https://www.motedis.com/en/Profile-40x10-I-Type-slot-5",
+      "preview": "previews/p40x10-i5.png",
+      "build": {
+        "role": "profile",
+        "system": {
+          "type": "I",
+          "slot": 5,
+          "grid": 20
+        },
+        "length": {
+          "parameter": "L",
+          "min": "50 mm",
+          "max": "1980 mm",
+          "stock": [
+            "1980 mm",
+            "1500 mm",
+            "1000 mm"
+          ],
+          "default": "1000 mm"
+        },
+        "section": {
+          "width": "10 mm",
+          "height": "40 mm"
+        },
+        "slot": {
+          "depth": "6.35 mm",
+          "opening": "5.2 mm",
+          "inner_width": "11.2 mm"
+        },
+        "mass_per_metre": "0.65 kg",
+        "frames": [
+          {
+            "name": "end_a",
+            "kind": "end"
+          },
+          {
+            "name": "end_b",
+            "kind": "end"
+          },
+          {
+            "name": "core_1",
+            "kind": "bore",
+            "diameter": "3.3 mm"
+          },
+          {
+            "name": "core_2",
+            "kind": "bore",
+            "diameter": "3.3 mm"
+          },
+          {
+            "name": "slot_x+_1",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_x+_2",
+            "kind": "slot"
+          }
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30281,7 +31947,130 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
+      }
+    },
+    {
+      "id": "p30x12l-i6",
+      "path": "profiles/p30x12l-i6.mitcad",
+      "category": "profiles",
+      "name": "Profile 30x12L I-type slot 6",
+      "designation": "Profile 30x12L I6 L={L}",
+      "supplier": "Motedis",
+      "part_number": "12x30 nut 6",
+      "supplier_url": "https://www.motedis.com/en/Profile-30x120L-I-Type-Slot-6-Copy",
+      "preview": "previews/p30x12l-i6.png",
+      "build": {
+        "role": "profile",
+        "system": {
+          "type": "I",
+          "slot": 6,
+          "grid": 30
+        },
+        "length": {
+          "parameter": "L",
+          "min": "50 mm",
+          "max": "1980 mm",
+          "stock": [
+            "1980 mm",
+            "1500 mm",
+            "1000 mm"
+          ],
+          "default": "1000 mm"
+        },
+        "section": {
+          "width": "12 mm",
+          "height": "30 mm"
+        },
+        "slot": {
+          "depth": "9.9 mm",
+          "opening": "6.4 mm",
+          "inner_width": "16.4 mm"
+        },
+        "mass_per_metre": "0.43 kg",
+        "frames": [
+          {
+            "name": "end_a",
+            "kind": "end"
+          },
+          {
+            "name": "end_b",
+            "kind": "end"
+          },
+          {
+            "name": "slot_x+_1",
+            "kind": "slot"
+          }
+        ],
+        "material": {
+          "density": 2700
+        }
+      }
+    },
+    {
+      "id": "p30x30l-i6",
+      "path": "profiles/p30x30l-i6.mitcad",
+      "category": "profiles",
+      "name": "Profile 30x30L I-type slot 6",
+      "designation": "Profile 30x30L I6 L={L}",
+      "supplier": "Motedis",
+      "part_number": "019597",
+      "supplier_url": "https://www.motedis.com/en/Profile-30x30L-I-Type-Slot-6",
+      "preview": "previews/p30x30l-i6.png",
+      "build": {
+        "role": "profile",
+        "system": {
+          "type": "I",
+          "slot": 6,
+          "grid": 30
+        },
+        "length": {
+          "parameter": "L",
+          "min": "50 mm",
+          "max": "6000 mm",
+          "stock": [
+            "6000 mm",
+            "1980 mm",
+            "1500 mm",
+            "1000 mm",
+            "500 mm"
+          ],
+          "default": "1000 mm"
+        },
+        "section": {
+          "width": "30 mm",
+          "height": "30 mm"
+        },
+        "slot": {
+          "depth": "9.9 mm",
+          "opening": "6.4 mm",
+          "inner_width": "16.4 mm"
+        },
+        "mass_per_metre": "0.91 kg",
+        "frames": [
+          {
+            "name": "end_a",
+            "kind": "end"
+          },
+          {
+            "name": "end_b",
+            "kind": "end"
+          },
+          {
+            "name": "slot_x+_1",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_x-_1",
+            "kind": "slot"
+          }
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30340,7 +32129,71 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
+      }
+    },
+    {
+      "id": "p60x12l-i6",
+      "path": "profiles/p60x12l-i6.mitcad",
+      "category": "profiles",
+      "name": "Profile 60x12L I-type slot 6",
+      "designation": "Profile 60x12L I6 L={L}",
+      "supplier": "Motedis",
+      "part_number": "12x60 nut 6",
+      "supplier_url": "https://www.motedis.com/en/Profile-60x12L-I-Type-Slot-6",
+      "preview": "previews/p60x12l-i6.png",
+      "build": {
+        "role": "profile",
+        "system": {
+          "type": "I",
+          "slot": 6,
+          "grid": 30
+        },
+        "length": {
+          "parameter": "L",
+          "min": "50 mm",
+          "max": "1980 mm",
+          "stock": [
+            "1980 mm",
+            "1500 mm",
+            "1000 mm"
+          ],
+          "default": "1000 mm"
+        },
+        "section": {
+          "width": "12 mm",
+          "height": "60 mm"
+        },
+        "slot": {
+          "depth": "9.9 mm",
+          "opening": "6.4 mm",
+          "inner_width": "16.4 mm"
+        },
+        "mass_per_metre": "0.81 kg",
+        "frames": [
+          {
+            "name": "end_a",
+            "kind": "end"
+          },
+          {
+            "name": "end_b",
+            "kind": "end"
+          },
+          {
+            "name": "slot_x+_1",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_x+_2",
+            "kind": "slot"
+          }
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30405,7 +32258,10 @@
             "name": "slot_x-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30453,7 +32309,10 @@
             "name": "end_b",
             "kind": "end"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30501,7 +32360,10 @@
             "name": "end_b",
             "kind": "end"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30549,7 +32411,10 @@
             "name": "end_b",
             "kind": "end"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30597,7 +32462,10 @@
             "name": "end_b",
             "kind": "end"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30660,7 +32528,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30718,7 +32589,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30780,7 +32654,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30842,7 +32719,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30908,7 +32788,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -30971,7 +32854,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31043,7 +32929,80 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
+      }
+    },
+    {
+      "id": "p40x80-ul-2n180g-i8",
+      "path": "profiles/p40x80-ul-2n180g-i8.mitcad",
+      "category": "profiles",
+      "name": "Profile 40x80 UL 2N180G I-type slot 8",
+      "designation": "Profile 40x80 UL 2N180G I8 L={L}",
+      "supplier": "Motedis",
+      "part_number": "I8 4080E2NP",
+      "supplier_url": "https://www.motedis.com/en/Profile-40x80-UL-2N180G-I-type-slot-8",
+      "preview": "previews/p40x80-ul-2n180g-i8.png",
+      "build": {
+        "role": "profile",
+        "system": {
+          "type": "I",
+          "slot": 8,
+          "grid": 40
+        },
+        "length": {
+          "parameter": "L",
+          "min": "50 mm",
+          "max": "1980 mm",
+          "stock": [
+            "1980 mm",
+            "1500 mm"
+          ],
+          "default": "1500 mm"
+        },
+        "section": {
+          "width": "80 mm",
+          "height": "40 mm"
+        },
+        "slot": {
+          "depth": "12.25 mm",
+          "opening": "8.2 mm",
+          "inner_width": "20.2 mm"
+        },
+        "mass_per_metre": "2.23 kg",
+        "frames": [
+          {
+            "name": "end_a",
+            "kind": "end"
+          },
+          {
+            "name": "end_b",
+            "kind": "end"
+          },
+          {
+            "name": "core_1",
+            "kind": "bore",
+            "diameter": "6.8 mm"
+          },
+          {
+            "name": "core_2",
+            "kind": "bore",
+            "diameter": "6.8 mm"
+          },
+          {
+            "name": "slot_x+_1",
+            "kind": "slot"
+          },
+          {
+            "name": "slot_x-_1",
+            "kind": "slot"
+          }
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31116,7 +33075,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31192,7 +33154,10 @@
             "name": "slot_y+_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31277,7 +33242,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31346,7 +33314,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31435,7 +33406,10 @@
             "name": "slot_y-_3",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31544,7 +33518,10 @@
             "name": "slot_y-_4",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31621,7 +33598,10 @@
             "name": "slot_y+_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31732,7 +33712,10 @@
             "name": "slot_y-_4",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31781,7 +33764,10 @@
             "name": "end_b",
             "kind": "end"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31846,12 +33832,11 @@
           {
             "name": "slot_y+_2",
             "kind": "slot"
-          },
-          {
-            "name": "slot_y-_1",
-            "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -31956,7 +33941,10 @@
             "name": "slot_y-_2",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -32021,28 +34009,11 @@
           {
             "name": "slot_x-_4",
             "kind": "slot"
-          },
-          {
-            "name": "slot_x-_5",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x-_6",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_x-_7",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_y+_1",
-            "kind": "slot"
-          },
-          {
-            "name": "slot_y-_1",
-            "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -32099,7 +34070,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -32161,7 +34135,10 @@
             "name": "slot_y+_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -32215,12 +34192,11 @@
             "name": "core_1",
             "kind": "bore",
             "diameter": "8 mm"
-          },
-          {
-            "name": "slot_y+_1",
-            "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -32272,7 +34248,10 @@
             "kind": "bore",
             "diameter": "8 mm"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -32325,7 +34304,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -32383,7 +34365,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -32441,7 +34426,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -32497,7 +34485,10 @@
             "name": "slot_y-_1",
             "kind": "slot"
           }
-        ]
+        ],
+        "material": {
+          "density": 2700
+        }
       }
     },
     {
@@ -43903,7 +45894,7 @@
       "build": {
         "role": "profile",
         "material": {
-          "density": 7970
+          "density": 8000
         },
         "length": {
           "parameter": "L",
@@ -55722,6 +57713,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "mounts": [
         {
           "name": "axis",
@@ -55798,6 +57790,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "mounts": [
         {
           "name": "axis",
@@ -55885,6 +57878,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "mounts": [
         {
           "name": "axis",
@@ -56081,6 +58075,7 @@
           }
         ]
       },
+      "not_sectioned": true,
       "mounts": [
         {
           "name": "axis",
@@ -56089,6 +58084,464 @@
         }
       ],
       "description": "25 sizes, 6.0x80 to 8.0x400."
+    },
+    {
+      "id": "lumber-dimensional",
+      "path": "dimensional-lumber/lumber-dimensional.mitcad",
+      "category": "dimensional-lumber",
+      "name": "Dimensional lumber (inch)",
+      "description": "Surfaced dry softwood lumber in the US nominal sizes 1x2 to 6x6 (2x4, 2x6, 4x4 and the others), modelled at the actual dressed size: a 2x4 is 1-1/2 x 3-1/2 in.",
+      "keywords": [
+        "lumber",
+        "timber",
+        "dimensional",
+        "dimension lumber",
+        "nominal",
+        "inch",
+        "imperial",
+        "framing",
+        "stud",
+        "joist",
+        "rafter",
+        "board",
+        "post",
+        "spruce",
+        "SPF",
+        "S4S",
+        "2x4",
+        "2x6",
+        "2x8",
+        "2x10",
+        "2x12",
+        "4x4",
+        "1x4"
+      ],
+      "license": "MIT",
+      "designation": "Lumber {Size} L={L}",
+      "preview": "previews/lumber-dimensional.png",
+      "row_previews": {
+        "1x2": "previews/lumber-dimensional-1x2.png",
+        "1x3": "previews/lumber-dimensional-1x3.png",
+        "1x4": "previews/lumber-dimensional-1x4.png",
+        "1x6": "previews/lumber-dimensional-1x6.png",
+        "1x8": "previews/lumber-dimensional-1x8.png",
+        "1x10": "previews/lumber-dimensional-1x10.png",
+        "1x12": "previews/lumber-dimensional-1x12.png",
+        "2x2": "previews/lumber-dimensional-2x2.png",
+        "2x3": "previews/lumber-dimensional-2x3.png",
+        "2x4": "previews/lumber-dimensional-2x4.png",
+        "2x6": "previews/lumber-dimensional-2x6.png",
+        "2x8": "previews/lumber-dimensional-2x8.png",
+        "2x10": "previews/lumber-dimensional-2x10.png",
+        "2x12": "previews/lumber-dimensional-2x12.png",
+        "2x14": "previews/lumber-dimensional-2x14.png",
+        "4x4": "previews/lumber-dimensional-4x4.png",
+        "4x6": "previews/lumber-dimensional-4x6.png",
+        "4x8": "previews/lumber-dimensional-4x8.png",
+        "4x10": "previews/lumber-dimensional-4x10.png",
+        "4x12": "previews/lumber-dimensional-4x12.png",
+        "6x6": "previews/lumber-dimensional-6x6.png"
+      },
+      "build": {
+        "role": "profile",
+        "kind": "timber",
+        "material": {
+          "species": "spruce",
+          "finish": "dimensioned",
+          "grade": "",
+          "density": 450,
+          "moisture": 19
+        },
+        "availability": "standard",
+        "length": {
+          "parameter": "L",
+          "min": 100,
+          "max": 7315.2,
+          "default": 2438.4,
+          "stock": [
+            2438.4,
+            3048,
+            3657.6,
+            4267.2,
+            4876.8,
+            5486.4,
+            6096
+          ]
+        },
+        "section": {
+          "width": "88.9 mm",
+          "height": "38.1 mm"
+        },
+        "nominal": {
+          "width": "101.6 mm",
+          "height": "50.8 mm",
+          "name": "2x4"
+        },
+        "rows": {
+          "1x2": {
+            "section": {
+              "width": "38.1 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "50.8 mm",
+              "height": "25.4 mm",
+              "name": "1x2"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "1x3": {
+            "section": {
+              "width": "63.5 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "76.2 mm",
+              "height": "25.4 mm",
+              "name": "1x3"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "1x4": {
+            "section": {
+              "width": "88.9 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "101.6 mm",
+              "height": "25.4 mm",
+              "name": "1x4"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "1x6": {
+            "section": {
+              "width": "139.7 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "152.4 mm",
+              "height": "25.4 mm",
+              "name": "1x6"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "1x8": {
+            "section": {
+              "width": "184.15 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "203.2 mm",
+              "height": "25.4 mm",
+              "name": "1x8"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "1x10": {
+            "section": {
+              "width": "234.95 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "254 mm",
+              "height": "25.4 mm",
+              "name": "1x10"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "1x12": {
+            "section": {
+              "width": "285.75 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "304.8 mm",
+              "height": "25.4 mm",
+              "name": "1x12"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "2x2": {
+            "section": {
+              "width": "38.1 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "50.8 mm",
+              "height": "50.8 mm",
+              "name": "2x2"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "2x3": {
+            "section": {
+              "width": "63.5 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "76.2 mm",
+              "height": "50.8 mm",
+              "name": "2x3"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "2x4": {
+            "section": {
+              "width": "88.9 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "101.6 mm",
+              "height": "50.8 mm",
+              "name": "2x4"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "2x6": {
+            "section": {
+              "width": "139.7 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "152.4 mm",
+              "height": "50.8 mm",
+              "name": "2x6"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "2x8": {
+            "section": {
+              "width": "184.15 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "203.2 mm",
+              "height": "50.8 mm",
+              "name": "2x8"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "2x10": {
+            "section": {
+              "width": "234.95 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "254 mm",
+              "height": "50.8 mm",
+              "name": "2x10"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "2x12": {
+            "section": {
+              "width": "285.75 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "304.8 mm",
+              "height": "50.8 mm",
+              "name": "2x12"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "2x14": {
+            "section": {
+              "width": "336.55 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "355.6 mm",
+              "height": "50.8 mm",
+              "name": "2x14"
+            },
+            "availability": "less common",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "4x4": {
+            "section": {
+              "width": "88.9 mm",
+              "height": "88.9 mm"
+            },
+            "nominal": {
+              "width": "101.6 mm",
+              "height": "101.6 mm",
+              "name": "4x4"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "4x6": {
+            "section": {
+              "width": "139.7 mm",
+              "height": "88.9 mm"
+            },
+            "nominal": {
+              "width": "152.4 mm",
+              "height": "101.6 mm",
+              "name": "4x6"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "4x8": {
+            "section": {
+              "width": "184.15 mm",
+              "height": "88.9 mm"
+            },
+            "nominal": {
+              "width": "203.2 mm",
+              "height": "101.6 mm",
+              "name": "4x8"
+            },
+            "availability": "less common",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "4x10": {
+            "section": {
+              "width": "234.95 mm",
+              "height": "88.9 mm"
+            },
+            "nominal": {
+              "width": "254 mm",
+              "height": "101.6 mm",
+              "name": "4x10"
+            },
+            "availability": "less common",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "4x12": {
+            "section": {
+              "width": "285.75 mm",
+              "height": "88.9 mm"
+            },
+            "nominal": {
+              "width": "304.8 mm",
+              "height": "101.6 mm",
+              "name": "4x12"
+            },
+            "availability": "less common",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          },
+          "6x6": {
+            "section": {
+              "width": "139.7 mm",
+              "height": "139.7 mm"
+            },
+            "nominal": {
+              "width": "152.4 mm",
+              "height": "152.4 mm",
+              "name": "6x6"
+            },
+            "availability": "standard",
+            "material": {
+              "species": "spruce",
+              "density": 450
+            }
+          }
+        },
+        "frames": [
+          {
+            "name": "end_a",
+            "kind": "end"
+          },
+          {
+            "name": "end_b",
+            "kind": "end"
+          },
+          {
+            "name": "face_xp",
+            "kind": "face"
+          },
+          {
+            "name": "face_xn",
+            "kind": "face"
+          },
+          {
+            "name": "face_yp",
+            "kind": "face"
+          },
+          {
+            "name": "face_yn",
+            "kind": "face"
+          }
+        ]
+      }
     },
     {
       "id": "timber-planed",
@@ -59644,6 +62097,237 @@
       "description": "9 sizes, 4 to 30."
     },
     {
+      "id": "osb-3",
+      "path": "sheets/osb-3.mitcad",
+      "category": "sheets",
+      "name": "OSB/3 board",
+      "keywords": [
+        "osb",
+        "oriented strand board",
+        "sheet",
+        "board",
+        "sheathing"
+      ],
+      "license": "MIT",
+      "designation": "OSB/3 {Thickness} mm",
+      "preview": "previews/osb-3.png",
+      "build": {
+        "role": "panel",
+        "availability": "standard",
+        "material": {
+          "product": "osb",
+          "species": "",
+          "finish": "unsanded",
+          "grade": "",
+          "density": 620
+        },
+        "panel": {
+          "mount": "face",
+          "thickness": "T",
+          "width": "W",
+          "height": "H",
+          "stock": [
+            [
+              1200,
+              2400
+            ],
+            [
+              1220,
+              2440
+            ],
+            [
+              1250,
+              2500
+            ]
+          ]
+        },
+        "rows": {
+          "9": {
+            "availability": "less common"
+          },
+          "11": {
+            "availability": "less common"
+          },
+          "12": {
+            "availability": "standard"
+          },
+          "15": {
+            "availability": "standard"
+          },
+          "18": {
+            "availability": "standard"
+          },
+          "22": {
+            "availability": "standard"
+          },
+          "25": {
+            "availability": "less common"
+          }
+        },
+        "frames": [
+          {
+            "name": "face",
+            "kind": "face"
+          }
+        ]
+      },
+      "description": "7 sizes, 9 to 25."
+    },
+    {
+      "id": "chipboard-p5",
+      "path": "sheets/chipboard-p5.mitcad",
+      "category": "sheets",
+      "name": "Chipboard P5",
+      "keywords": [
+        "chipboard",
+        "particle board",
+        "sheet",
+        "board",
+        "flooring"
+      ],
+      "license": "MIT",
+      "designation": "Chipboard P5 {Thickness} mm",
+      "preview": "previews/chipboard-p5.png",
+      "build": {
+        "role": "panel",
+        "availability": "standard",
+        "material": {
+          "product": "chipboard",
+          "species": "",
+          "finish": "sanded",
+          "grade": "",
+          "density": 680
+        },
+        "panel": {
+          "mount": "face",
+          "thickness": "T",
+          "width": "W",
+          "height": "H",
+          "stock": [
+            [
+              1200,
+              2400
+            ],
+            [
+              600,
+              2400
+            ]
+          ]
+        },
+        "rows": {
+          "10": {
+            "availability": "less common"
+          },
+          "12": {
+            "availability": "standard"
+          },
+          "16": {
+            "availability": "standard"
+          },
+          "18": {
+            "availability": "standard"
+          },
+          "22": {
+            "availability": "standard"
+          },
+          "25": {
+            "availability": "less common"
+          }
+        },
+        "frames": [
+          {
+            "name": "face",
+            "kind": "face"
+          }
+        ]
+      },
+      "description": "6 sizes, 10 to 25."
+    },
+    {
+      "id": "mdf",
+      "path": "sheets/mdf.mitcad",
+      "category": "sheets",
+      "name": "MDF",
+      "keywords": [
+        "mdf",
+        "fibreboard",
+        "fiberboard",
+        "medium-density fibreboard",
+        "sheet",
+        "board"
+      ],
+      "license": "MIT",
+      "designation": "MDF {Thickness} mm",
+      "preview": "previews/mdf.png",
+      "build": {
+        "role": "panel",
+        "availability": "standard",
+        "material": {
+          "product": "mdf",
+          "species": "",
+          "finish": "sanded",
+          "grade": "",
+          "density": 740
+        },
+        "panel": {
+          "mount": "face",
+          "thickness": "T",
+          "width": "W",
+          "height": "H",
+          "stock": [
+            [
+              1220,
+              2440
+            ],
+            [
+              1220,
+              2800
+            ],
+            [
+              2070,
+              2800
+            ]
+          ]
+        },
+        "rows": {
+          "3": {
+            "availability": "less common"
+          },
+          "6": {
+            "availability": "standard"
+          },
+          "9": {
+            "availability": "standard"
+          },
+          "12": {
+            "availability": "standard"
+          },
+          "16": {
+            "availability": "standard"
+          },
+          "18": {
+            "availability": "standard"
+          },
+          "22": {
+            "availability": "standard"
+          },
+          "25": {
+            "availability": "standard"
+          },
+          "30": {
+            "availability": "less common"
+          }
+        },
+        "frames": [
+          {
+            "name": "face",
+            "kind": "face"
+          }
+        ]
+      },
+      "description": "9 sizes, 3 to 30."
+    },
+    {
       "id": "floorboard-tg",
       "path": "tongue-and-groove/floorboard-tg.mitcad",
       "category": "tongue-and-groove",
@@ -60445,6 +63129,9 @@
       "preview": "previews/tube-d20-core.png",
       "build": {
         "role": "linear",
+        "material": {
+          "density": 2700
+        },
         "length": {
           "parameter": "L",
           "min": "50 mm",
@@ -60468,7 +63155,8 @@
           "kind": "shaft",
           "size": "19.98 mm"
         }
-      }
+      },
+      "not_sectioned": true
     },
     {
       "id": "spacer-m4-l10",
@@ -60592,6 +63280,7 @@
           "joint": "rigid"
         }
       ],
+      "not_sectioned": true,
       "rows": {
         "M1.6x2.5": {
           "standards": [
@@ -79226,6 +81915,7 @@
           "joint": "rigid"
         }
       ],
+      "not_sectioned": true,
       "rows": {
         "M1.6x2": {
           "standards": [
@@ -90669,6 +93359,7 @@
           "joint": "rigid"
         }
       ],
+      "not_sectioned": true,
       "rows": {
         "M3x8": {
           "standards": [
@@ -95503,6 +98194,7 @@
           "joint": "rigid"
         }
       ],
+      "not_sectioned": true,
       "rows": {
         "M1.6": {
           "standards": [
@@ -96295,6 +98987,7 @@
           "joint": "rigid"
         }
       ],
+      "not_sectioned": true,
       "rows": {
         "M1.6": {
           "standards": [
@@ -96988,6 +99681,957 @@
           ]
         }
       }
+    },
+    {
+      "id": "inch-hex-cap-screw",
+      "path": "screws/inch-hex-cap-screw.mitcad",
+      "category": "screws",
+      "name": "Hex cap screw, inch",
+      "standard": "ASME B18.2.1",
+      "keywords": [
+        "hex bolt",
+        "hex cap screw",
+        "finished hex bolt",
+        "inch",
+        "imperial",
+        "SAE",
+        "UNC",
+        "UNF",
+        "ASME B18.2.1"
+      ],
+      "preview": "previews/inch-hex-cap-screw.png",
+      "license": "CC0-1.0",
+      "designation": "{standard} hex cap screw {Size} x {Length}",
+      "description": "130 sizes, 1/4-20 UNC x 1/2 in to 3/4-16 UNF x 6 in.",
+      "mounts": [
+        {
+          "name": "seat",
+          "kind": "shaft",
+          "joint": "rigid"
+        }
+      ],
+      "not_sectioned": true,
+      "rows": {
+        "1/4-20 UNC x 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-20 UNC x 5/8 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-20 UNC x 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-20 UNC x 1 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-20 UNC x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-20 UNC x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-20 UNC x 1 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-20 UNC x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-20 UNC x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-20 UNC x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-28 UNF x 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-28 UNF x 5/8 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-28 UNF x 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-28 UNF x 1 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-28 UNF x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-28 UNF x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-28 UNF x 1 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-28 UNF x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-28 UNF x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/4-28 UNF x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-18 UNC x 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-18 UNC x 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-18 UNC x 1 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-18 UNC x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-18 UNC x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-18 UNC x 1 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-18 UNC x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-18 UNC x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-18 UNC x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-24 UNF x 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-24 UNF x 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-24 UNF x 1 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-24 UNF x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-24 UNF x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-24 UNF x 1 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-24 UNF x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-24 UNF x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/16-24 UNF x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-16 UNC x 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-16 UNC x 1 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-16 UNC x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-16 UNC x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-16 UNC x 1 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-16 UNC x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-16 UNC x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-16 UNC x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-16 UNC x 3 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-16 UNC x 4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-24 UNF x 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-24 UNF x 1 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-24 UNF x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-24 UNF x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-24 UNF x 1 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-24 UNF x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-24 UNF x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-24 UNF x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-24 UNF x 3 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/8-24 UNF x 4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-14 UNC x 1 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-14 UNC x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-14 UNC x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-14 UNC x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-14 UNC x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-14 UNC x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-14 UNC x 3 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-14 UNC x 4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-20 UNF x 1 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-20 UNF x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-20 UNF x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-20 UNF x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-20 UNF x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-20 UNF x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-20 UNF x 3 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "7/16-20 UNF x 4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 1 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 1 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 3 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 5 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-13 UNC x 6 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 1 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 1 3/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 3 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 5 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "1/2-20 UNF x 6 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-11 UNC x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-11 UNC x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-11 UNC x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-11 UNC x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-11 UNC x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-11 UNC x 3 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-11 UNC x 4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-11 UNC x 5 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-11 UNC x 6 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-18 UNF x 1 1/4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-18 UNF x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-18 UNF x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-18 UNF x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-18 UNF x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-18 UNF x 3 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-18 UNF x 4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-18 UNF x 5 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "5/8-18 UNF x 6 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-10 UNC x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-10 UNC x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-10 UNC x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-10 UNC x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-10 UNC x 3 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-10 UNC x 4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-10 UNC x 5 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-10 UNC x 6 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-16 UNF x 1 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-16 UNF x 2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-16 UNF x 2 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-16 UNF x 3 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-16 UNF x 3 1/2 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-16 UNF x 4 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-16 UNF x 5 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        },
+        "3/4-16 UNF x 6 in": {
+          "standards": [
+            "ASME B18.2.1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "inch-hex-nut",
+      "path": "nuts/inch-hex-nut.mitcad",
+      "category": "nuts",
+      "name": "Hex nut, inch",
+      "standard": "ASME B18.2.2",
+      "keywords": [
+        "hex nut",
+        "nut",
+        "inch",
+        "imperial",
+        "SAE",
+        "UNC",
+        "UNF",
+        "ASME B18.2.2"
+      ],
+      "preview": "previews/inch-hex-nut.png",
+      "license": "CC0-1.0",
+      "designation": "{standard} hex nut {Size}",
+      "description": "14 sizes, 1/4-20 UNC to 3/4-16 UNF.",
+      "mounts": [
+        {
+          "name": "seat",
+          "kind": "hole",
+          "joint": "rigid"
+        }
+      ],
+      "not_sectioned": true,
+      "rows": {
+        "1/4-20 UNC": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "1/4-28 UNF": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "5/16-18 UNC": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "5/16-24 UNF": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "3/8-16 UNC": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "3/8-24 UNF": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "7/16-14 UNC": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "7/16-20 UNF": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "1/2-13 UNC": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "1/2-20 UNF": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "5/8-11 UNC": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "5/8-18 UNF": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "3/4-10 UNC": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        },
+        "3/4-16 UNF": {
+          "standards": [
+            "ASME B18.2.2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "inch-plain-washer",
+      "path": "washers/inch-plain-washer.mitcad",
+      "category": "washers",
+      "name": "Plain washer, inch",
+      "standard": "ASME B18.22.1",
+      "keywords": [
+        "washer",
+        "flat washer",
+        "plain washer",
+        "type A",
+        "SAE",
+        "USS",
+        "inch",
+        "imperial",
+        "ASME B18.22.1"
+      ],
+      "preview": "previews/inch-plain-washer.png",
+      "license": "CC0-1.0",
+      "designation": "{standard} type A plain washer {Size} {Series}",
+      "description": "14 sizes, 1/4 Narrow to 3/4 Wide.",
+      "mounts": [
+        {
+          "name": "seat",
+          "kind": "hole",
+          "joint": "rigid"
+        }
+      ],
+      "not_sectioned": true,
+      "rows": {
+        "1/4 Narrow": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "1/4 Wide": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "5/16 Narrow": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "5/16 Wide": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "3/8 Narrow": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "3/8 Wide": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "7/16 Narrow": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "7/16 Wide": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "1/2 Narrow": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "1/2 Wide": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "5/8 Narrow": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "5/8 Wide": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "3/4 Narrow": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        },
+        "3/4 Wide": {
+          "standards": [
+            "ASME B18.22.1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rivet-nut-flat",
+      "path": "rivet-nuts/rivet-nut-flat.mitcad",
+      "category": "rivet-nuts",
+      "name": "Blind rivet nut, flat head",
+      "standard": "",
+      "keywords": [
+        "rivet nut",
+        "blind rivet nut",
+        "blind nut",
+        "insert nut",
+        "tube",
+        "sheet metal",
+        "flat head"
+      ],
+      "preview": "previews/rivet-nut-flat.png",
+      "license": "CC0-1.0",
+      "designation": "Blind rivet nut {Size} flat head, grip {Grip} mm, {Material}",
+      "description": "20 sizes, M4 0.5-3 Steel to M10 3.5-6 Aluminum.",
+      "mounts": [
+        {
+          "name": "seat",
+          "kind": "shaft",
+          "joint": "rigid"
+        },
+        {
+          "name": "screw",
+          "kind": "hole",
+          "joint": "rigid"
+        }
+      ],
+      "not_sectioned": true
+    },
+    {
+      "id": "rivet-nut-reduced",
+      "path": "rivet-nuts/rivet-nut-reduced.mitcad",
+      "category": "rivet-nuts",
+      "name": "Blind rivet nut, reduced head",
+      "standard": "",
+      "keywords": [
+        "rivet nut",
+        "blind rivet nut",
+        "blind nut",
+        "insert nut",
+        "tube",
+        "sheet metal",
+        "reduced head"
+      ],
+      "preview": "previews/rivet-nut-reduced.png",
+      "license": "CC0-1.0",
+      "designation": "Blind rivet nut {Size} reduced head, grip {Grip} mm, {Material}",
+      "description": "20 sizes, M4 0.5-3 Steel to M10 3.5-6 Aluminum.",
+      "mounts": [
+        {
+          "name": "seat",
+          "kind": "shaft",
+          "joint": "rigid"
+        },
+        {
+          "name": "screw",
+          "kind": "hole",
+          "joint": "rigid"
+        }
+      ],
+      "not_sectioned": true
     }
   ],
   "suppliers": [

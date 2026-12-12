@@ -1,0 +1,286 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "d1",
+      "expression": "0.281 in",
+      "unit": "mm",
+      "value": 7.1374,
+      "comment": "Inside diameter"
+    },
+    {
+      "name": "d2",
+      "expression": "0.625 in",
+      "unit": "mm",
+      "value": 15.875,
+      "comment": "Outside diameter"
+    },
+    {
+      "name": "h",
+      "expression": "0.065 in",
+      "unit": "mm",
+      "value": 1.651,
+      "comment": "Thickness"
+    },
+    {
+      "name": "Size",
+      "expression": "'1/4'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    },
+    {
+      "name": "Series",
+      "expression": "'Narrow'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Washer",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "d2",
+      "height": "h",
+      "operation": "new_body"
+    },
+    {
+      "uid": "F2",
+      "name": "Hole",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "d1",
+      "height": "h",
+      "operation": "cut"
+    },
+    {
+      "uid": "F3",
+      "name": "Mount seat",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mount": {
+        "name": "seat",
+        "kind": "hole"
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Body1",
+      "appearance": "zinc_plated"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "zinc_plated",
+      "name": "Steel - Zinc plated",
+      "base_color": [
+        0.74,
+        0.76,
+        0.79
+      ],
+      "metalness": 1.0,
+      "roughness": 0.27,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Size",
+      "Series"
+    ],
+    "closed": true,
+    "parameters": [
+      "d1",
+      "d2",
+      "h"
+    ],
+    "default": "1/4 Narrow",
+    "rows": [
+      {
+        "name": "1/4 Narrow",
+        "values": {
+          "Series": "'Narrow'",
+          "Size": "'1/4'",
+          "d1": "0.281 in",
+          "d2": "0.625 in",
+          "h": "0.065 in"
+        }
+      },
+      {
+        "name": "1/4 Wide",
+        "values": {
+          "Series": "'Wide'",
+          "Size": "'1/4'",
+          "d1": "0.312 in",
+          "d2": "0.734 in",
+          "h": "0.065 in"
+        }
+      },
+      {
+        "name": "5/16 Narrow",
+        "values": {
+          "Series": "'Narrow'",
+          "Size": "'5/16'",
+          "d1": "0.344 in",
+          "d2": "0.688 in",
+          "h": "0.065 in"
+        }
+      },
+      {
+        "name": "5/16 Wide",
+        "values": {
+          "Series": "'Wide'",
+          "Size": "'5/16'",
+          "d1": "0.375 in",
+          "d2": "0.875 in",
+          "h": "0.083 in"
+        }
+      },
+      {
+        "name": "3/8 Narrow",
+        "values": {
+          "Series": "'Narrow'",
+          "Size": "'3/8'",
+          "d1": "0.406 in",
+          "d2": "0.812 in",
+          "h": "0.065 in"
+        }
+      },
+      {
+        "name": "3/8 Wide",
+        "values": {
+          "Series": "'Wide'",
+          "Size": "'3/8'",
+          "d1": "0.438 in",
+          "d2": "1 in",
+          "h": "0.083 in"
+        }
+      },
+      {
+        "name": "7/16 Narrow",
+        "values": {
+          "Series": "'Narrow'",
+          "Size": "'7/16'",
+          "d1": "0.469 in",
+          "d2": "0.922 in",
+          "h": "0.065 in"
+        }
+      },
+      {
+        "name": "7/16 Wide",
+        "values": {
+          "Series": "'Wide'",
+          "Size": "'7/16'",
+          "d1": "0.5 in",
+          "d2": "1.25 in",
+          "h": "0.083 in"
+        }
+      },
+      {
+        "name": "1/2 Narrow",
+        "values": {
+          "Series": "'Narrow'",
+          "Size": "'1/2'",
+          "d1": "0.531 in",
+          "d2": "1.062 in",
+          "h": "0.095 in"
+        }
+      },
+      {
+        "name": "1/2 Wide",
+        "values": {
+          "Series": "'Wide'",
+          "Size": "'1/2'",
+          "d1": "0.562 in",
+          "d2": "1.375 in",
+          "h": "0.109 in"
+        }
+      },
+      {
+        "name": "5/8 Narrow",
+        "values": {
+          "Series": "'Narrow'",
+          "Size": "'5/8'",
+          "d1": "0.656 in",
+          "d2": "1.312 in",
+          "h": "0.095 in"
+        }
+      },
+      {
+        "name": "5/8 Wide",
+        "values": {
+          "Series": "'Wide'",
+          "Size": "'5/8'",
+          "d1": "0.688 in",
+          "d2": "1.75 in",
+          "h": "0.134 in"
+        }
+      },
+      {
+        "name": "3/4 Narrow",
+        "values": {
+          "Series": "'Narrow'",
+          "Size": "'3/4'",
+          "d1": "0.812 in",
+          "d2": "1.469 in",
+          "h": "0.134 in"
+        }
+      },
+      {
+        "name": "3/4 Wide",
+        "values": {
+          "Series": "'Wide'",
+          "Size": "'3/4'",
+          "d1": "0.812 in",
+          "d2": "2 in",
+          "h": "0.148 in"
+        }
+      }
+    ]
+  }
+}

@@ -77,7 +77,149 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "MGN-12CA"
+      "name": "MGN-12CA",
+      "appearance": "custom1",
+      "face_appearances": {
+        "F1:import(103)": "custom2",
+        "F1:import(104)": "custom3",
+        "F1:import(106)": "custom2",
+        "F1:import(107)": "custom2",
+        "F1:import(108)": "custom2",
+        "F1:import(109)": "custom2",
+        "F1:import(135)": "custom2",
+        "F1:import(136)": "custom2",
+        "F1:import(137)": "custom2",
+        "F1:import(138)": "custom2",
+        "F1:import(139)": "custom2",
+        "F1:import(140)": "custom2",
+        "F1:import(141)": "custom2",
+        "F1:import(2)": "custom4",
+        "F1:import(33)": "custom3",
+        "F1:import(52)": "custom2",
+        "F1:import(54)": "custom2",
+        "F1:import(55)": "custom2",
+        "F1:import(56)": "custom2",
+        "F1:import(57)": "custom2",
+        "F1:import(58)": "custom2",
+        "F1:import(59)": "custom2",
+        "F1:import(60)": "custom2",
+        "F1:import(61)": "custom3",
+        "F1:import(62)": "custom3",
+        "F1:import(63)": "custom3",
+        "F1:import(64)": "custom3",
+        "F1:import(65)": "custom3",
+        "F1:import(66)": "custom3",
+        "F1:import(67)": "custom3",
+        "F1:import(79)": "custom3",
+        "F1:import(80)": "custom3",
+        "F1:import(81)": "custom3",
+        "F1:import(82)": "custom3",
+        "F1:import(83)": "custom3",
+        "F1:import(84)": "custom3",
+        "F1:import(85)": "custom3",
+        "F1:import(88)": "custom3",
+        "F1:import(89)": "custom2",
+        "F1:import(90)": "custom3",
+        "F1:import(95)": "custom3",
+        "F1:import(96)": "custom2",
+        "F1:import(97)": "custom2",
+        "F1:import(98)": "custom2",
+        "F1:import(99)": "custom3"
+      }
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 192 192 192",
+      "base_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 0 0 0",
+      "base_color": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom3",
+      "name": "Imported color 45 45 45",
+      "base_color": [
+        0.176471,
+        0.176471,
+        0.176471
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom4",
+      "name": "Imported color 131 138 134",
+      "base_color": [
+        0.513725,
+        0.541176,
+        0.52549
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

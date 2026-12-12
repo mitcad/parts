@@ -147,27 +147,104 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Motedis_Aluminium_Housing_suitable_for_Trapezoidal_lead_screw_nut_D26_L24"
+      "name": "Motedis_Aluminium_Housing_suitable_for_Trapezoidal_lead_screw_nut_D26_L24",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b1",
-      "name": "1Motedis_Trapezgewindemutter12x3R"
+      "name": "1Motedis_Trapezgewindemutter12x3R",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b2",
-      "name": "DIN 914 M5 x 10"
+      "name": "DIN 914 M5 x 10",
+      "appearance": "custom3"
     },
     {
       "uid": "F1.b3",
-      "name": "DIN 914 M5 x 10 (2)"
+      "name": "DIN 914 M5 x 10 (2)",
+      "appearance": "custom3"
     },
     {
       "uid": "F1.b4",
-      "name": "DIN 914 M5 x 10 (3)"
+      "name": "DIN 914 M5 x 10 (3)",
+      "appearance": "custom3"
     },
     {
       "uid": "F1.b5",
-      "name": "DIN 914 M5 x 10 (4)"
+      "name": "DIN 914 M5 x 10 (4)",
+      "appearance": "custom3"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 192 192 192",
+      "base_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 255 255 255",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom3",
+      "name": "Imported color 163 163 175",
+      "base_color": [
+        0.639216,
+        0.639216,
+        0.686275
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

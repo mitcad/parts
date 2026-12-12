@@ -1,0 +1,576 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "d",
+      "expression": "5 mm",
+      "unit": "mm",
+      "value": 5.0,
+      "comment": "Nominal thread diameter"
+    },
+    {
+      "name": "dh",
+      "expression": "7 mm",
+      "unit": "mm",
+      "value": 7.0,
+      "comment": "Mounting hole diameter"
+    },
+    {
+      "name": "d1",
+      "expression": "7 mm",
+      "unit": "mm",
+      "value": 7.0,
+      "comment": "Body diameter"
+    },
+    {
+      "name": "dk",
+      "expression": "8 mm",
+      "unit": "mm",
+      "value": 8.0,
+      "comment": "Head diameter"
+    },
+    {
+      "name": "k",
+      "expression": "0.6 mm",
+      "unit": "mm",
+      "value": 0.6,
+      "comment": "Head height"
+    },
+    {
+      "name": "L",
+      "expression": "11.5 mm",
+      "unit": "mm",
+      "value": 11.5,
+      "comment": "Body length under the head"
+    },
+    {
+      "name": "gmin",
+      "expression": "0.5 mm",
+      "unit": "mm",
+      "value": 0.5,
+      "comment": "Thinnest wall the grip holds"
+    },
+    {
+      "name": "gmax",
+      "expression": "3 mm",
+      "unit": "mm",
+      "value": 3.0,
+      "comment": "Thickest wall the grip holds"
+    },
+    {
+      "name": "d2",
+      "expression": "-L",
+      "unit": "mm",
+      "value": -11.5,
+      "comment": "Body height",
+      "owner": "F2"
+    },
+    {
+      "name": "d3",
+      "expression": "-L",
+      "unit": "mm",
+      "value": -11.5,
+      "comment": "Bore height",
+      "owner": "F3"
+    },
+    {
+      "name": "Size",
+      "expression": "'M5'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    },
+    {
+      "name": "Grip",
+      "expression": "'0.5-3'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    },
+    {
+      "name": "Material",
+      "expression": "'Steel'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Head",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "dk",
+      "height": "k",
+      "operation": "new_body"
+    },
+    {
+      "uid": "F2",
+      "name": "Body",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "d1",
+      "height": "d2",
+      "operation": "join"
+    },
+    {
+      "uid": "F3",
+      "name": "Bore",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "d",
+      "height": "d3",
+      "operation": "cut"
+    },
+    {
+      "uid": "F4",
+      "name": "Bore through the head",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "d",
+      "height": "k",
+      "operation": "cut"
+    },
+    {
+      "uid": "F5",
+      "name": "Head top",
+      "type": "construction_plane",
+      "definition": {
+        "type": "offset",
+        "plane": "xy",
+        "distance": "k"
+      }
+    },
+    {
+      "uid": "F6",
+      "name": "Mount seat",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mount": {
+        "name": "seat",
+        "kind": "shaft"
+      }
+    },
+    {
+      "uid": "F7",
+      "name": "Mount screw",
+      "type": "joint_origin",
+      "geometry": "F5",
+      "mount": {
+        "name": "screw",
+        "kind": "hole"
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Body1",
+      "appearance": "zinc_plated"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "zinc_plated",
+      "name": "Steel - Zinc plated",
+      "base_color": [
+        0.74,
+        0.76,
+        0.79
+      ],
+      "metalness": 1.0,
+      "roughness": 0.27,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Size",
+      "Grip",
+      "Material"
+    ],
+    "closed": true,
+    "parameters": [
+      "d",
+      "dh",
+      "d1",
+      "dk",
+      "k",
+      "L",
+      "gmin",
+      "gmax"
+    ],
+    "default": "M5 0.5-3 Steel",
+    "rows": [
+      {
+        "name": "M4 0.5-3 Steel",
+        "values": {
+          "Grip": "'0.5-3'",
+          "L": "10 mm",
+          "Material": "'Steel'",
+          "Size": "'M4'",
+          "d": "4 mm",
+          "d1": "6 mm",
+          "dh": "6 mm",
+          "dk": "7 mm",
+          "gmax": "3 mm",
+          "gmin": "0.5 mm",
+          "k": "0.5 mm"
+        }
+      },
+      {
+        "name": "M4 0.5-3 Aluminum",
+        "values": {
+          "Grip": "'0.5-3'",
+          "L": "10 mm",
+          "Material": "'Aluminum'",
+          "Size": "'M4'",
+          "d": "4 mm",
+          "d1": "6 mm",
+          "dh": "6 mm",
+          "dk": "7 mm",
+          "gmax": "3 mm",
+          "gmin": "0.5 mm",
+          "k": "0.5 mm"
+        }
+      },
+      {
+        "name": "M4 3-4.5 Steel",
+        "values": {
+          "Grip": "'3-4.5'",
+          "L": "11.5 mm",
+          "Material": "'Steel'",
+          "Size": "'M4'",
+          "d": "4 mm",
+          "d1": "6 mm",
+          "dh": "6 mm",
+          "dk": "7 mm",
+          "gmax": "4.5 mm",
+          "gmin": "3 mm",
+          "k": "0.5 mm"
+        }
+      },
+      {
+        "name": "M4 3-4.5 Aluminum",
+        "values": {
+          "Grip": "'3-4.5'",
+          "L": "11.5 mm",
+          "Material": "'Aluminum'",
+          "Size": "'M4'",
+          "d": "4 mm",
+          "d1": "6 mm",
+          "dh": "6 mm",
+          "dk": "7 mm",
+          "gmax": "4.5 mm",
+          "gmin": "3 mm",
+          "k": "0.5 mm"
+        }
+      },
+      {
+        "name": "M5 0.5-3 Steel",
+        "values": {
+          "Grip": "'0.5-3'",
+          "L": "11.5 mm",
+          "Material": "'Steel'",
+          "Size": "'M5'",
+          "d": "5 mm",
+          "d1": "7 mm",
+          "dh": "7 mm",
+          "dk": "8 mm",
+          "gmax": "3 mm",
+          "gmin": "0.5 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M5 0.5-3 Aluminum",
+        "values": {
+          "Grip": "'0.5-3'",
+          "L": "11.5 mm",
+          "Material": "'Aluminum'",
+          "Size": "'M5'",
+          "d": "5 mm",
+          "d1": "7 mm",
+          "dh": "7 mm",
+          "dk": "8 mm",
+          "gmax": "3 mm",
+          "gmin": "0.5 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M5 3-5.5 Steel",
+        "values": {
+          "Grip": "'3-5.5'",
+          "L": "14 mm",
+          "Material": "'Steel'",
+          "Size": "'M5'",
+          "d": "5 mm",
+          "d1": "7 mm",
+          "dh": "7 mm",
+          "dk": "8 mm",
+          "gmax": "5.5 mm",
+          "gmin": "3 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M5 3-5.5 Aluminum",
+        "values": {
+          "Grip": "'3-5.5'",
+          "L": "14 mm",
+          "Material": "'Aluminum'",
+          "Size": "'M5'",
+          "d": "5 mm",
+          "d1": "7 mm",
+          "dh": "7 mm",
+          "dk": "8 mm",
+          "gmax": "5.5 mm",
+          "gmin": "3 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M6 0.5-3 Steel",
+        "values": {
+          "Grip": "'0.5-3'",
+          "L": "14.5 mm",
+          "Material": "'Steel'",
+          "Size": "'M6'",
+          "d": "6 mm",
+          "d1": "9 mm",
+          "dh": "9 mm",
+          "dk": "10 mm",
+          "gmax": "3 mm",
+          "gmin": "0.5 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M6 0.5-3 Aluminum",
+        "values": {
+          "Grip": "'0.5-3'",
+          "L": "14.5 mm",
+          "Material": "'Aluminum'",
+          "Size": "'M6'",
+          "d": "6 mm",
+          "d1": "9 mm",
+          "dh": "9 mm",
+          "dk": "10 mm",
+          "gmax": "3 mm",
+          "gmin": "0.5 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M6 3-5.5 Steel",
+        "values": {
+          "Grip": "'3-5.5'",
+          "L": "17 mm",
+          "Material": "'Steel'",
+          "Size": "'M6'",
+          "d": "6 mm",
+          "d1": "9 mm",
+          "dh": "9 mm",
+          "dk": "10 mm",
+          "gmax": "5.5 mm",
+          "gmin": "3 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M6 3-5.5 Aluminum",
+        "values": {
+          "Grip": "'3-5.5'",
+          "L": "17 mm",
+          "Material": "'Aluminum'",
+          "Size": "'M6'",
+          "d": "6 mm",
+          "d1": "9 mm",
+          "dh": "9 mm",
+          "dk": "10 mm",
+          "gmax": "5.5 mm",
+          "gmin": "3 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M8 0.5-3 Steel",
+        "values": {
+          "Grip": "'0.5-3'",
+          "L": "16 mm",
+          "Material": "'Steel'",
+          "Size": "'M8'",
+          "d": "8 mm",
+          "d1": "11 mm",
+          "dh": "11 mm",
+          "dk": "12 mm",
+          "gmax": "3 mm",
+          "gmin": "0.5 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M8 0.5-3 Aluminum",
+        "values": {
+          "Grip": "'0.5-3'",
+          "L": "16 mm",
+          "Material": "'Aluminum'",
+          "Size": "'M8'",
+          "d": "8 mm",
+          "d1": "11 mm",
+          "dh": "11 mm",
+          "dk": "12 mm",
+          "gmax": "3 mm",
+          "gmin": "0.5 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M8 3-5.5 Steel",
+        "values": {
+          "Grip": "'3-5.5'",
+          "L": "18.5 mm",
+          "Material": "'Steel'",
+          "Size": "'M8'",
+          "d": "8 mm",
+          "d1": "11 mm",
+          "dh": "11 mm",
+          "dk": "12 mm",
+          "gmax": "5.5 mm",
+          "gmin": "3 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M8 3-5.5 Aluminum",
+        "values": {
+          "Grip": "'3-5.5'",
+          "L": "18.5 mm",
+          "Material": "'Aluminum'",
+          "Size": "'M8'",
+          "d": "8 mm",
+          "d1": "11 mm",
+          "dh": "11 mm",
+          "dk": "12 mm",
+          "gmax": "5.5 mm",
+          "gmin": "3 mm",
+          "k": "0.6 mm"
+        }
+      },
+      {
+        "name": "M10 1-3.5 Steel",
+        "values": {
+          "Grip": "'1-3.5'",
+          "L": "22 mm",
+          "Material": "'Steel'",
+          "Size": "'M10'",
+          "d": "10 mm",
+          "d1": "13 mm",
+          "dh": "13 mm",
+          "dk": "14 mm",
+          "gmax": "3.5 mm",
+          "gmin": "1 mm",
+          "k": "0.8 mm"
+        }
+      },
+      {
+        "name": "M10 1-3.5 Aluminum",
+        "values": {
+          "Grip": "'1-3.5'",
+          "L": "22 mm",
+          "Material": "'Aluminum'",
+          "Size": "'M10'",
+          "d": "10 mm",
+          "d1": "13 mm",
+          "dh": "13 mm",
+          "dk": "14 mm",
+          "gmax": "3.5 mm",
+          "gmin": "1 mm",
+          "k": "0.8 mm"
+        }
+      },
+      {
+        "name": "M10 3.5-6 Steel",
+        "values": {
+          "Grip": "'3.5-6'",
+          "L": "24.5 mm",
+          "Material": "'Steel'",
+          "Size": "'M10'",
+          "d": "10 mm",
+          "d1": "13 mm",
+          "dh": "13 mm",
+          "dk": "14 mm",
+          "gmax": "6 mm",
+          "gmin": "3.5 mm",
+          "k": "0.8 mm"
+        }
+      },
+      {
+        "name": "M10 3.5-6 Aluminum",
+        "values": {
+          "Grip": "'3.5-6'",
+          "L": "24.5 mm",
+          "Material": "'Aluminum'",
+          "Size": "'M10'",
+          "d": "10 mm",
+          "d1": "13 mm",
+          "dh": "13 mm",
+          "dk": "14 mm",
+          "gmax": "6 mm",
+          "gmin": "3.5 mm",
+          "k": "0.8 mm"
+        }
+      }
+    ]
+  }
+}

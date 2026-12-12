@@ -1,0 +1,220 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "D",
+      "expression": "35 mm",
+      "unit": "mm",
+      "value": 35.0,
+      "comment": ""
+    },
+    {
+      "name": "C",
+      "expression": "12 mm",
+      "unit": "mm",
+      "value": 12.0,
+      "comment": ""
+    },
+    {
+      "name": "A",
+      "expression": "52 mm",
+      "unit": "mm",
+      "value": 52.0,
+      "comment": ""
+    },
+    {
+      "name": "W",
+      "expression": "16 mm",
+      "unit": "mm",
+      "value": 16.0,
+      "comment": ""
+    },
+    {
+      "name": "H",
+      "expression": "11 mm",
+      "unit": "mm",
+      "value": 11.0,
+      "comment": ""
+    },
+    {
+      "name": "T",
+      "expression": "4 mm",
+      "unit": "mm",
+      "value": 4.0,
+      "comment": ""
+    },
+    {
+      "name": "P",
+      "expression": "40 mm",
+      "unit": "mm",
+      "value": 40.0,
+      "comment": ""
+    },
+    {
+      "name": "K",
+      "expression": "0 mm",
+      "unit": "mm",
+      "value": 0.0,
+      "comment": ""
+    },
+    {
+      "name": "d1",
+      "expression": "-C",
+      "unit": "mm",
+      "value": -12.0,
+      "comment": "Cup height",
+      "owner": "F1"
+    },
+    {
+      "name": "d2",
+      "expression": "-W / 2",
+      "unit": "mm",
+      "value": -8.0,
+      "comment": "Arm y",
+      "owner": "F2"
+    },
+    {
+      "name": "d3",
+      "expression": "A - T",
+      "unit": "mm",
+      "value": 48.0,
+      "comment": "Plate x",
+      "owner": "F3"
+    },
+    {
+      "name": "d4",
+      "expression": "-P / 2",
+      "unit": "mm",
+      "value": -20.0,
+      "comment": "Plate y",
+      "owner": "F3"
+    },
+    {
+      "name": "d5",
+      "expression": "H + K",
+      "unit": "mm",
+      "value": 11.0,
+      "comment": "Plate height",
+      "owner": "F3"
+    },
+    {
+      "name": "Overlay",
+      "expression": "'Full overlay'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Cup",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "D",
+      "height": "d1",
+      "operation": "new_body"
+    },
+    {
+      "uid": "F2",
+      "name": "Arm",
+      "type": "box",
+      "plane": "xy",
+      "corner": [
+        0.0,
+        "d2"
+      ],
+      "length": "A",
+      "width": "W",
+      "height": "H",
+      "operation": "join"
+    },
+    {
+      "uid": "F3",
+      "name": "Plate",
+      "type": "box",
+      "plane": "xy",
+      "corner": [
+        "d3",
+        "d4"
+      ],
+      "length": "T",
+      "width": "P",
+      "height": "d5",
+      "operation": "join"
+    },
+    {
+      "uid": "F4",
+      "name": "mount:door",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Body1"
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Overlay"
+    ],
+    "closed": true,
+    "parameters": [
+      "K"
+    ],
+    "default": "Full overlay",
+    "rows": [
+      {
+        "name": "Full overlay",
+        "values": {
+          "K": "0 mm",
+          "Overlay": "'Full overlay'"
+        },
+        "designation": "Concealed hinge 35 mm, full overlay"
+      },
+      {
+        "name": "Half overlay",
+        "values": {
+          "K": "9 mm",
+          "Overlay": "'Half overlay'"
+        },
+        "designation": "Concealed hinge 35 mm, half overlay"
+      },
+      {
+        "name": "Inset",
+        "values": {
+          "K": "18 mm",
+          "Overlay": "'Inset'"
+        },
+        "designation": "Concealed hinge 35 mm, inset"
+      }
+    ]
+  }
+}

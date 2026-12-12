@@ -77,7 +77,101 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Motedis_HRC15FN-SZ-V0-N-BLOCK"
+      "name": "Motedis_HRC15FN-SZ-V0-N-BLOCK",
+      "appearance": "custom1",
+      "face_appearances": {
+        "F1:import(141)": "custom3",
+        "F1:import(142)": "custom3",
+        "F1:import(24)": "custom3",
+        "F1:import(25)": "custom3",
+        "F1:import(64)": "custom2",
+        "F1:import(65)": "custom2",
+        "F1:import(66)": "custom2",
+        "F1:import(72)": "custom2",
+        "F1:import(73)": "custom2",
+        "F1:import(74)": "custom2",
+        "F1:import(75)": "custom2",
+        "F1:import(76)": "custom2",
+        "F1:import(77)": "custom2",
+        "F1:import(78)": "custom2",
+        "F1:import(79)": "custom2",
+        "F1:import(80)": "custom2",
+        "F1:import(81)": "custom2",
+        "F1:import(82)": "custom2",
+        "F1:import(83)": "custom2",
+        "F1:import(84)": "custom2"
+      }
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 192 192 192",
+      "base_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 64 64 64",
+      "base_color": [
+        0.25098,
+        0.25098,
+        0.25098
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom3",
+      "name": "Imported color 202 209 238",
+      "base_color": [
+        0.792157,
+        0.819608,
+        0.933333
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

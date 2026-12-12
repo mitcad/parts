@@ -1,0 +1,2047 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "d",
+      "expression": "0.25 in",
+      "unit": "mm",
+      "value": 6.35,
+      "comment": "Nominal size (basic major diameter)"
+    },
+    {
+      "name": "P",
+      "expression": "0.05 in",
+      "unit": "mm",
+      "value": 1.27,
+      "comment": "Thread pitch (1 in / threads per inch)"
+    },
+    {
+      "name": "s",
+      "expression": "0.4375 in",
+      "unit": "mm",
+      "value": 11.112499999999999,
+      "comment": "Width across flats"
+    },
+    {
+      "name": "k",
+      "expression": "0.15625 in",
+      "unit": "mm",
+      "value": 3.96875,
+      "comment": "Head height"
+    },
+    {
+      "name": "L",
+      "expression": "1 in",
+      "unit": "mm",
+      "value": 25.4,
+      "comment": "Nominal length"
+    },
+    {
+      "name": "d1",
+      "expression": "-L",
+      "unit": "mm",
+      "value": -25.4,
+      "comment": "Shank height",
+      "owner": "F3"
+    },
+    {
+      "name": "Size",
+      "expression": "'1/4-20 UNC'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    },
+    {
+      "name": "Length",
+      "expression": "'1 in'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    },
+    {
+      "name": "d2",
+      "expression": "0.06 * s",
+      "unit": "mm",
+      "value": 0.66675,
+      "comment": "Head chamfer distance",
+      "owner": "F4"
+    },
+    {
+      "name": "d3",
+      "expression": "min(L, 2 * d + 0.25 in)",
+      "unit": "mm",
+      "value": 19.049999999999997,
+      "comment": "Thread length",
+      "owner": "F5"
+    },
+    {
+      "name": "d4",
+      "expression": "d - 1.182532 * P",
+      "unit": "mm",
+      "value": 4.848184359999999,
+      "comment": "Thread chamfer_diameter",
+      "owner": "F5"
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Head sketch",
+      "type": "sketch",
+      "plane": "xy",
+      "entities": [
+        {
+          "id": "c1",
+          "type": "line",
+          "start": "p7",
+          "end": "p8"
+        },
+        {
+          "id": "c2",
+          "type": "line",
+          "start": "p8",
+          "end": "p9"
+        },
+        {
+          "id": "c3",
+          "type": "line",
+          "start": "p9",
+          "end": "p10"
+        },
+        {
+          "id": "c4",
+          "type": "line",
+          "start": "p10",
+          "end": "p11"
+        },
+        {
+          "id": "c5",
+          "type": "line",
+          "start": "p11",
+          "end": "p12"
+        },
+        {
+          "id": "c6",
+          "type": "line",
+          "start": "p12",
+          "end": "p7"
+        },
+        {
+          "id": "p7",
+          "type": "point",
+          "at": [
+            5.55625,
+            -3.207902433184858
+          ]
+        },
+        {
+          "id": "p8",
+          "type": "point",
+          "at": [
+            5.55625,
+            3.207902433184857
+          ]
+        },
+        {
+          "id": "p9",
+          "type": "point",
+          "at": [
+            2.1451430501483952e-15,
+            6.415804866369716
+          ]
+        },
+        {
+          "id": "p10",
+          "type": "point",
+          "at": [
+            -5.556249999999999,
+            3.2079024331848602
+          ]
+        },
+        {
+          "id": "p11",
+          "type": "point",
+          "at": [
+            -5.5562499999999995,
+            -3.2079024331848585
+          ]
+        },
+        {
+          "id": "p12",
+          "type": "point",
+          "at": [
+            2.9229592402375913e-15,
+            -6.415804866369716
+          ]
+        },
+        {
+          "id": "p13",
+          "type": "point",
+          "at": [
+            -2.4005462344688077e-24,
+            -1.0339757656912846e-25
+          ],
+          "fixed": true
+        },
+        {
+          "id": "c14",
+          "type": "circle",
+          "center": "p13",
+          "radius": 5.5562499999999995,
+          "construction": true
+        },
+        {
+          "id": "c15",
+          "type": "circle",
+          "center": "p13",
+          "radius": 6.415804866369716,
+          "construction": true
+        }
+      ],
+      "constraints": [
+        {
+          "id": "k1",
+          "type": "tangent",
+          "a": "c1",
+          "b": "c14"
+        },
+        {
+          "id": "k2",
+          "type": "tangent",
+          "a": "c2",
+          "b": "c14"
+        },
+        {
+          "id": "k3",
+          "type": "tangent",
+          "a": "c3",
+          "b": "c14"
+        },
+        {
+          "id": "k4",
+          "type": "tangent",
+          "a": "c4",
+          "b": "c14"
+        },
+        {
+          "id": "k5",
+          "type": "tangent",
+          "a": "c5",
+          "b": "c14"
+        },
+        {
+          "id": "k6",
+          "type": "tangent",
+          "a": "c6",
+          "b": "c14"
+        },
+        {
+          "id": "k7",
+          "type": "coincident",
+          "point": "p7",
+          "entity": "c15"
+        },
+        {
+          "id": "k8",
+          "type": "coincident",
+          "point": "p8",
+          "entity": "c15"
+        },
+        {
+          "id": "k9",
+          "type": "coincident",
+          "point": "p9",
+          "entity": "c15"
+        },
+        {
+          "id": "k10",
+          "type": "coincident",
+          "point": "p10",
+          "entity": "c15"
+        },
+        {
+          "id": "k11",
+          "type": "coincident",
+          "point": "p11",
+          "entity": "c15"
+        },
+        {
+          "id": "k12",
+          "type": "coincident",
+          "point": "p12",
+          "entity": "c15"
+        },
+        {
+          "id": "k13",
+          "type": "vertical",
+          "line": "c1"
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "k14",
+          "type": "diameter",
+          "curve": "c14",
+          "value": "s"
+        }
+      ],
+      "steps": [
+        {
+          "id": 1,
+          "kind": "polygon",
+          "entities": [
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6",
+            "c14",
+            "c15"
+          ],
+          "constraints": [
+            "k1",
+            "k2",
+            "k3",
+            "k4",
+            "k5",
+            "k6",
+            "k7",
+            "k8",
+            "k9",
+            "k10",
+            "k11",
+            "k12"
+          ]
+        },
+        {
+          "id": 2,
+          "kind": "add_constraint",
+          "constraints": [
+            "k13"
+          ]
+        },
+        {
+          "id": 3,
+          "kind": "add_dimension",
+          "constraints": [
+            "k14"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "F2",
+      "name": "Head",
+      "type": "extrude",
+      "profiles": [
+        {
+          "sketch": "F1",
+          "region": "r{c1[c6,c2],c2[c1,c3],c3[c2,c4],c4[c3,c5],c5[c4,c6],c6[c5,c1]}"
+        }
+      ],
+      "extent": {
+        "type": "distance",
+        "distance": "k"
+      },
+      "operation": "new_body"
+    },
+    {
+      "uid": "F3",
+      "name": "Shank",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "d",
+      "height": "d1",
+      "operation": "join"
+    },
+    {
+      "uid": "F4",
+      "name": "Head chamfer",
+      "type": "chamfer",
+      "body": "F2.b0",
+      "edges": [
+        "E{F2:end(r{c1[c6,c2],c2[c1,c3],c3[c2,c4],c4[c3,c5],c5[c4,c6],c6[c5,c1]})|F2:side(c1[c6,c2])}",
+        "E{F2:end(r{c1[c6,c2],c2[c1,c3],c3[c2,c4],c4[c3,c5],c5[c4,c6],c6[c5,c1]})|F2:side(c6[c5,c1])}",
+        "E{F2:end(r{c1[c6,c2],c2[c1,c3],c3[c2,c4],c4[c3,c5],c5[c4,c6],c6[c5,c1]})|F2:side(c2[c1,c3])}",
+        "E{F2:end(r{c1[c6,c2],c2[c1,c3],c3[c2,c4],c4[c3,c5],c5[c4,c6],c6[c5,c1]})|F2:side(c3[c2,c4])}",
+        "E{F2:end(r{c1[c6,c2],c2[c1,c3],c3[c2,c4],c4[c3,c5],c5[c4,c6],c6[c5,c1]})|F2:side(c4[c3,c5])}",
+        "E{F2:end(r{c1[c6,c2],c2[c1,c3],c3[c2,c4],c4[c3,c5],c5[c4,c6],c6[c5,c1]})|F2:side(c5[c4,c6])}"
+      ],
+      "size": {
+        "type": "equal_distance",
+        "distance": "d2"
+      }
+    },
+    {
+      "uid": "F5",
+      "name": "Thread",
+      "type": "thread",
+      "faces": [
+        {
+          "body": "F2.b0",
+          "face": "F3:side0"
+        }
+      ],
+      "thread": {
+        "standard": "unified",
+        "designation": "1/4-20 UNC"
+      },
+      "length": "d3",
+      "location": "low_end",
+      "chamfer": "both",
+      "chamfer_diameter": "d4"
+    },
+    {
+      "uid": "F6",
+      "name": "Mount seat",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mount": {
+        "name": "seat",
+        "kind": "shaft"
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F2.b0",
+      "name": "Body1",
+      "appearance": "zinc_plated"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "zinc_plated",
+      "name": "Steel - Zinc plated",
+      "base_color": [
+        0.74,
+        0.76,
+        0.79
+      ],
+      "metalness": 1.0,
+      "roughness": 0.27,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Size",
+      "Length"
+    ],
+    "closed": true,
+    "parameters": [
+      "d",
+      "P",
+      "s",
+      "k",
+      "L"
+    ],
+    "default": "1/4-20 UNC x 1 in",
+    "rows": [
+      {
+        "name": "1/4-20 UNC x 1/2 in",
+        "values": {
+          "L": "0.5 in",
+          "Length": "'1/2 in'",
+          "P": "0.05 in",
+          "Size": "'1/4-20 UNC'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-20 UNC x 5/8 in",
+        "values": {
+          "L": "0.625 in",
+          "Length": "'5/8 in'",
+          "P": "0.05 in",
+          "Size": "'1/4-20 UNC'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-20 UNC x 3/4 in",
+        "values": {
+          "L": "0.75 in",
+          "Length": "'3/4 in'",
+          "P": "0.05 in",
+          "Size": "'1/4-20 UNC'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-20 UNC x 1 in",
+        "values": {
+          "L": "1 in",
+          "Length": "'1 in'",
+          "P": "0.05 in",
+          "Size": "'1/4-20 UNC'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-20 UNC x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "0.05 in",
+          "Size": "'1/4-20 UNC'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-20 UNC x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "0.05 in",
+          "Size": "'1/4-20 UNC'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-20 UNC x 1 3/4 in",
+        "values": {
+          "L": "1.75 in",
+          "Length": "'1 3/4 in'",
+          "P": "0.05 in",
+          "Size": "'1/4-20 UNC'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-20 UNC x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "0.05 in",
+          "Size": "'1/4-20 UNC'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-20 UNC x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "0.05 in",
+          "Size": "'1/4-20 UNC'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-20 UNC x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "0.05 in",
+          "Size": "'1/4-20 UNC'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-28 UNF x 1/2 in",
+        "values": {
+          "L": "0.5 in",
+          "Length": "'1/2 in'",
+          "P": "1 in / 28",
+          "Size": "'1/4-28 UNF'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-28 UNF x 5/8 in",
+        "values": {
+          "L": "0.625 in",
+          "Length": "'5/8 in'",
+          "P": "1 in / 28",
+          "Size": "'1/4-28 UNF'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-28 UNF x 3/4 in",
+        "values": {
+          "L": "0.75 in",
+          "Length": "'3/4 in'",
+          "P": "1 in / 28",
+          "Size": "'1/4-28 UNF'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-28 UNF x 1 in",
+        "values": {
+          "L": "1 in",
+          "Length": "'1 in'",
+          "P": "1 in / 28",
+          "Size": "'1/4-28 UNF'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-28 UNF x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "1 in / 28",
+          "Size": "'1/4-28 UNF'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-28 UNF x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "1 in / 28",
+          "Size": "'1/4-28 UNF'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-28 UNF x 1 3/4 in",
+        "values": {
+          "L": "1.75 in",
+          "Length": "'1 3/4 in'",
+          "P": "1 in / 28",
+          "Size": "'1/4-28 UNF'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-28 UNF x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "1 in / 28",
+          "Size": "'1/4-28 UNF'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-28 UNF x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "1 in / 28",
+          "Size": "'1/4-28 UNF'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "1/4-28 UNF x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "1 in / 28",
+          "Size": "'1/4-28 UNF'",
+          "d": "0.25 in",
+          "k": "0.15625 in",
+          "s": "0.4375 in"
+        }
+      },
+      {
+        "name": "5/16-18 UNC x 1/2 in",
+        "values": {
+          "L": "0.5 in",
+          "Length": "'1/2 in'",
+          "P": "1 in / 18",
+          "Size": "'5/16-18 UNC'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-18 UNC x 3/4 in",
+        "values": {
+          "L": "0.75 in",
+          "Length": "'3/4 in'",
+          "P": "1 in / 18",
+          "Size": "'5/16-18 UNC'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-18 UNC x 1 in",
+        "values": {
+          "L": "1 in",
+          "Length": "'1 in'",
+          "P": "1 in / 18",
+          "Size": "'5/16-18 UNC'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-18 UNC x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "1 in / 18",
+          "Size": "'5/16-18 UNC'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-18 UNC x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "1 in / 18",
+          "Size": "'5/16-18 UNC'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-18 UNC x 1 3/4 in",
+        "values": {
+          "L": "1.75 in",
+          "Length": "'1 3/4 in'",
+          "P": "1 in / 18",
+          "Size": "'5/16-18 UNC'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-18 UNC x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "1 in / 18",
+          "Size": "'5/16-18 UNC'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-18 UNC x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "1 in / 18",
+          "Size": "'5/16-18 UNC'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-18 UNC x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "1 in / 18",
+          "Size": "'5/16-18 UNC'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-24 UNF x 1/2 in",
+        "values": {
+          "L": "0.5 in",
+          "Length": "'1/2 in'",
+          "P": "1 in / 24",
+          "Size": "'5/16-24 UNF'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-24 UNF x 3/4 in",
+        "values": {
+          "L": "0.75 in",
+          "Length": "'3/4 in'",
+          "P": "1 in / 24",
+          "Size": "'5/16-24 UNF'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-24 UNF x 1 in",
+        "values": {
+          "L": "1 in",
+          "Length": "'1 in'",
+          "P": "1 in / 24",
+          "Size": "'5/16-24 UNF'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-24 UNF x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "1 in / 24",
+          "Size": "'5/16-24 UNF'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-24 UNF x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "1 in / 24",
+          "Size": "'5/16-24 UNF'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-24 UNF x 1 3/4 in",
+        "values": {
+          "L": "1.75 in",
+          "Length": "'1 3/4 in'",
+          "P": "1 in / 24",
+          "Size": "'5/16-24 UNF'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-24 UNF x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "1 in / 24",
+          "Size": "'5/16-24 UNF'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-24 UNF x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "1 in / 24",
+          "Size": "'5/16-24 UNF'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "5/16-24 UNF x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "1 in / 24",
+          "Size": "'5/16-24 UNF'",
+          "d": "0.3125 in",
+          "k": "0.203125 in",
+          "s": "0.5 in"
+        }
+      },
+      {
+        "name": "3/8-16 UNC x 3/4 in",
+        "values": {
+          "L": "0.75 in",
+          "Length": "'3/4 in'",
+          "P": "0.0625 in",
+          "Size": "'3/8-16 UNC'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-16 UNC x 1 in",
+        "values": {
+          "L": "1 in",
+          "Length": "'1 in'",
+          "P": "0.0625 in",
+          "Size": "'3/8-16 UNC'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-16 UNC x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "0.0625 in",
+          "Size": "'3/8-16 UNC'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-16 UNC x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "0.0625 in",
+          "Size": "'3/8-16 UNC'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-16 UNC x 1 3/4 in",
+        "values": {
+          "L": "1.75 in",
+          "Length": "'1 3/4 in'",
+          "P": "0.0625 in",
+          "Size": "'3/8-16 UNC'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-16 UNC x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "0.0625 in",
+          "Size": "'3/8-16 UNC'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-16 UNC x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "0.0625 in",
+          "Size": "'3/8-16 UNC'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-16 UNC x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "0.0625 in",
+          "Size": "'3/8-16 UNC'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-16 UNC x 3 1/2 in",
+        "values": {
+          "L": "3.5 in",
+          "Length": "'3 1/2 in'",
+          "P": "0.0625 in",
+          "Size": "'3/8-16 UNC'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-16 UNC x 4 in",
+        "values": {
+          "L": "4 in",
+          "Length": "'4 in'",
+          "P": "0.0625 in",
+          "Size": "'3/8-16 UNC'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-24 UNF x 3/4 in",
+        "values": {
+          "L": "0.75 in",
+          "Length": "'3/4 in'",
+          "P": "1 in / 24",
+          "Size": "'3/8-24 UNF'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-24 UNF x 1 in",
+        "values": {
+          "L": "1 in",
+          "Length": "'1 in'",
+          "P": "1 in / 24",
+          "Size": "'3/8-24 UNF'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-24 UNF x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "1 in / 24",
+          "Size": "'3/8-24 UNF'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-24 UNF x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "1 in / 24",
+          "Size": "'3/8-24 UNF'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-24 UNF x 1 3/4 in",
+        "values": {
+          "L": "1.75 in",
+          "Length": "'1 3/4 in'",
+          "P": "1 in / 24",
+          "Size": "'3/8-24 UNF'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-24 UNF x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "1 in / 24",
+          "Size": "'3/8-24 UNF'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-24 UNF x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "1 in / 24",
+          "Size": "'3/8-24 UNF'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-24 UNF x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "1 in / 24",
+          "Size": "'3/8-24 UNF'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-24 UNF x 3 1/2 in",
+        "values": {
+          "L": "3.5 in",
+          "Length": "'3 1/2 in'",
+          "P": "1 in / 24",
+          "Size": "'3/8-24 UNF'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "3/8-24 UNF x 4 in",
+        "values": {
+          "L": "4 in",
+          "Length": "'4 in'",
+          "P": "1 in / 24",
+          "Size": "'3/8-24 UNF'",
+          "d": "0.375 in",
+          "k": "0.234375 in",
+          "s": "0.5625 in"
+        }
+      },
+      {
+        "name": "7/16-14 UNC x 1 in",
+        "values": {
+          "L": "1 in",
+          "Length": "'1 in'",
+          "P": "1 in / 14",
+          "Size": "'7/16-14 UNC'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-14 UNC x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "1 in / 14",
+          "Size": "'7/16-14 UNC'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-14 UNC x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "1 in / 14",
+          "Size": "'7/16-14 UNC'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-14 UNC x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "1 in / 14",
+          "Size": "'7/16-14 UNC'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-14 UNC x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "1 in / 14",
+          "Size": "'7/16-14 UNC'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-14 UNC x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "1 in / 14",
+          "Size": "'7/16-14 UNC'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-14 UNC x 3 1/2 in",
+        "values": {
+          "L": "3.5 in",
+          "Length": "'3 1/2 in'",
+          "P": "1 in / 14",
+          "Size": "'7/16-14 UNC'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-14 UNC x 4 in",
+        "values": {
+          "L": "4 in",
+          "Length": "'4 in'",
+          "P": "1 in / 14",
+          "Size": "'7/16-14 UNC'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-20 UNF x 1 in",
+        "values": {
+          "L": "1 in",
+          "Length": "'1 in'",
+          "P": "0.05 in",
+          "Size": "'7/16-20 UNF'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-20 UNF x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "0.05 in",
+          "Size": "'7/16-20 UNF'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-20 UNF x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "0.05 in",
+          "Size": "'7/16-20 UNF'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-20 UNF x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "0.05 in",
+          "Size": "'7/16-20 UNF'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-20 UNF x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "0.05 in",
+          "Size": "'7/16-20 UNF'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-20 UNF x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "0.05 in",
+          "Size": "'7/16-20 UNF'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-20 UNF x 3 1/2 in",
+        "values": {
+          "L": "3.5 in",
+          "Length": "'3 1/2 in'",
+          "P": "0.05 in",
+          "Size": "'7/16-20 UNF'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "7/16-20 UNF x 4 in",
+        "values": {
+          "L": "4 in",
+          "Length": "'4 in'",
+          "P": "0.05 in",
+          "Size": "'7/16-20 UNF'",
+          "d": "0.4375 in",
+          "k": "0.28125 in",
+          "s": "0.625 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 1 in",
+        "values": {
+          "L": "1 in",
+          "Length": "'1 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 1 3/4 in",
+        "values": {
+          "L": "1.75 in",
+          "Length": "'1 3/4 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 3 1/2 in",
+        "values": {
+          "L": "3.5 in",
+          "Length": "'3 1/2 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 4 in",
+        "values": {
+          "L": "4 in",
+          "Length": "'4 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 5 in",
+        "values": {
+          "L": "5 in",
+          "Length": "'5 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-13 UNC x 6 in",
+        "values": {
+          "L": "6 in",
+          "Length": "'6 in'",
+          "P": "1 in / 13",
+          "Size": "'1/2-13 UNC'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 1 in",
+        "values": {
+          "L": "1 in",
+          "Length": "'1 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 1 3/4 in",
+        "values": {
+          "L": "1.75 in",
+          "Length": "'1 3/4 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 3 1/2 in",
+        "values": {
+          "L": "3.5 in",
+          "Length": "'3 1/2 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 4 in",
+        "values": {
+          "L": "4 in",
+          "Length": "'4 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 5 in",
+        "values": {
+          "L": "5 in",
+          "Length": "'5 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "1/2-20 UNF x 6 in",
+        "values": {
+          "L": "6 in",
+          "Length": "'6 in'",
+          "P": "0.05 in",
+          "Size": "'1/2-20 UNF'",
+          "d": "0.5 in",
+          "k": "0.3125 in",
+          "s": "0.75 in"
+        }
+      },
+      {
+        "name": "5/8-11 UNC x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "1 in / 11",
+          "Size": "'5/8-11 UNC'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-11 UNC x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "1 in / 11",
+          "Size": "'5/8-11 UNC'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-11 UNC x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "1 in / 11",
+          "Size": "'5/8-11 UNC'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-11 UNC x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "1 in / 11",
+          "Size": "'5/8-11 UNC'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-11 UNC x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "1 in / 11",
+          "Size": "'5/8-11 UNC'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-11 UNC x 3 1/2 in",
+        "values": {
+          "L": "3.5 in",
+          "Length": "'3 1/2 in'",
+          "P": "1 in / 11",
+          "Size": "'5/8-11 UNC'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-11 UNC x 4 in",
+        "values": {
+          "L": "4 in",
+          "Length": "'4 in'",
+          "P": "1 in / 11",
+          "Size": "'5/8-11 UNC'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-11 UNC x 5 in",
+        "values": {
+          "L": "5 in",
+          "Length": "'5 in'",
+          "P": "1 in / 11",
+          "Size": "'5/8-11 UNC'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-11 UNC x 6 in",
+        "values": {
+          "L": "6 in",
+          "Length": "'6 in'",
+          "P": "1 in / 11",
+          "Size": "'5/8-11 UNC'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-18 UNF x 1 1/4 in",
+        "values": {
+          "L": "1.25 in",
+          "Length": "'1 1/4 in'",
+          "P": "1 in / 18",
+          "Size": "'5/8-18 UNF'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-18 UNF x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "1 in / 18",
+          "Size": "'5/8-18 UNF'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-18 UNF x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "1 in / 18",
+          "Size": "'5/8-18 UNF'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-18 UNF x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "1 in / 18",
+          "Size": "'5/8-18 UNF'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-18 UNF x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "1 in / 18",
+          "Size": "'5/8-18 UNF'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-18 UNF x 3 1/2 in",
+        "values": {
+          "L": "3.5 in",
+          "Length": "'3 1/2 in'",
+          "P": "1 in / 18",
+          "Size": "'5/8-18 UNF'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-18 UNF x 4 in",
+        "values": {
+          "L": "4 in",
+          "Length": "'4 in'",
+          "P": "1 in / 18",
+          "Size": "'5/8-18 UNF'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-18 UNF x 5 in",
+        "values": {
+          "L": "5 in",
+          "Length": "'5 in'",
+          "P": "1 in / 18",
+          "Size": "'5/8-18 UNF'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "5/8-18 UNF x 6 in",
+        "values": {
+          "L": "6 in",
+          "Length": "'6 in'",
+          "P": "1 in / 18",
+          "Size": "'5/8-18 UNF'",
+          "d": "0.625 in",
+          "k": "0.390625 in",
+          "s": "0.9375 in"
+        }
+      },
+      {
+        "name": "3/4-10 UNC x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "0.1 in",
+          "Size": "'3/4-10 UNC'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-10 UNC x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "0.1 in",
+          "Size": "'3/4-10 UNC'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-10 UNC x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "0.1 in",
+          "Size": "'3/4-10 UNC'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-10 UNC x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "0.1 in",
+          "Size": "'3/4-10 UNC'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-10 UNC x 3 1/2 in",
+        "values": {
+          "L": "3.5 in",
+          "Length": "'3 1/2 in'",
+          "P": "0.1 in",
+          "Size": "'3/4-10 UNC'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-10 UNC x 4 in",
+        "values": {
+          "L": "4 in",
+          "Length": "'4 in'",
+          "P": "0.1 in",
+          "Size": "'3/4-10 UNC'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-10 UNC x 5 in",
+        "values": {
+          "L": "5 in",
+          "Length": "'5 in'",
+          "P": "0.1 in",
+          "Size": "'3/4-10 UNC'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-10 UNC x 6 in",
+        "values": {
+          "L": "6 in",
+          "Length": "'6 in'",
+          "P": "0.1 in",
+          "Size": "'3/4-10 UNC'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-16 UNF x 1 1/2 in",
+        "values": {
+          "L": "1.5 in",
+          "Length": "'1 1/2 in'",
+          "P": "0.0625 in",
+          "Size": "'3/4-16 UNF'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-16 UNF x 2 in",
+        "values": {
+          "L": "2 in",
+          "Length": "'2 in'",
+          "P": "0.0625 in",
+          "Size": "'3/4-16 UNF'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-16 UNF x 2 1/2 in",
+        "values": {
+          "L": "2.5 in",
+          "Length": "'2 1/2 in'",
+          "P": "0.0625 in",
+          "Size": "'3/4-16 UNF'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-16 UNF x 3 in",
+        "values": {
+          "L": "3 in",
+          "Length": "'3 in'",
+          "P": "0.0625 in",
+          "Size": "'3/4-16 UNF'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-16 UNF x 3 1/2 in",
+        "values": {
+          "L": "3.5 in",
+          "Length": "'3 1/2 in'",
+          "P": "0.0625 in",
+          "Size": "'3/4-16 UNF'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-16 UNF x 4 in",
+        "values": {
+          "L": "4 in",
+          "Length": "'4 in'",
+          "P": "0.0625 in",
+          "Size": "'3/4-16 UNF'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-16 UNF x 5 in",
+        "values": {
+          "L": "5 in",
+          "Length": "'5 in'",
+          "P": "0.0625 in",
+          "Size": "'3/4-16 UNF'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      },
+      {
+        "name": "3/4-16 UNF x 6 in",
+        "values": {
+          "L": "6 in",
+          "Length": "'6 in'",
+          "P": "0.0625 in",
+          "Size": "'3/4-16 UNF'",
+          "d": "0.75 in",
+          "k": "0.46875 in",
+          "s": "1.125 in"
+        }
+      }
+    ]
+  }
+}

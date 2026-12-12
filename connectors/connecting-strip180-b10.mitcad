@@ -245,55 +245,139 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Motedis_S10BCS180"
+      "name": "Motedis_S10BCS180",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b1",
-      "name": "DIN 933 - M8  x 16"
+      "name": "DIN 933 - M8  x 16",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b2",
-      "name": "DIN 7980 - 8"
+      "name": "DIN 7980 - 8",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b3",
-      "name": "DIN 7349 - 8.4"
+      "name": "DIN 7349 - 8.4",
+      "appearance": "custom3"
     },
     {
       "uid": "F1.b4",
-      "name": "DIN 933 - M8  x 16 (2)"
+      "name": "DIN 933 - M8  x 16 (2)",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b5",
-      "name": "DIN 7980 - 8 (2)"
+      "name": "DIN 7980 - 8 (2)",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b6",
-      "name": "DIN 7349 - 8.4 (2)"
+      "name": "DIN 7349 - 8.4 (2)",
+      "appearance": "custom3"
     },
     {
       "uid": "F1.b7",
-      "name": "DIN 933 - M8  x 16 (3)"
+      "name": "DIN 933 - M8  x 16 (3)",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b8",
-      "name": "DIN 7980 - 8 (3)"
+      "name": "DIN 7980 - 8 (3)",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b9",
-      "name": "DIN 7349 - 8.4 (3)"
+      "name": "DIN 7349 - 8.4 (3)",
+      "appearance": "custom3"
     },
     {
       "uid": "F1.b10",
-      "name": "DIN 933 - M8  x 16 (4)"
+      "name": "DIN 933 - M8  x 16 (4)",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b11",
-      "name": "DIN 7980 - 8 (4)"
+      "name": "DIN 7980 - 8 (4)",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b12",
-      "name": "DIN 7349 - 8.4 (4)"
+      "name": "DIN 7349 - 8.4 (4)",
+      "appearance": "custom3"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 191 191 191",
+      "base_color": [
+        0.74902,
+        0.74902,
+        0.74902
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 190 188 186",
+      "base_color": [
+        0.745098,
+        0.737255,
+        0.729412
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom3",
+      "name": "Imported color 77 78 74",
+      "base_color": [
+        0.301961,
+        0.305882,
+        0.290196
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

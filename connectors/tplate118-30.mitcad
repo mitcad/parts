@@ -77,7 +77,33 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "T-CONN 2TO2 [118 118 3] 30 H12 D6-5"
+      "name": "T-CONN 2TO2 [118 118 3] 30 H12 D6-5",
+      "appearance": "custom1"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 191 191 191",
+      "base_color": [
+        0.74902,
+        0.74902,
+        0.74902
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

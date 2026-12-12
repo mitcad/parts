@@ -77,7 +77,80 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Motedis_HRC20FN-SZ-V0-N"
+      "name": "Motedis_HRC20FN-SZ-V0-N",
+      "appearance": "custom1",
+      "face_appearances": {
+        "F1:import(2)": "custom2",
+        "F1:import(25)": "custom2",
+        "F1:import(272)": "custom2",
+        "F1:import(29)": "custom2",
+        "F1:import(3)": "custom2",
+        "F1:import(30)": "custom2",
+        "F1:import(31)": "custom2",
+        "F1:import(32)": "custom2",
+        "F1:import(33)": "custom2",
+        "F1:import(38)": "custom2",
+        "F1:import(40)": "custom2",
+        "F1:import(41)": "custom2",
+        "F1:import(42)": "custom2",
+        "F1:import(63)": "custom2",
+        "F1:import(64)": "custom2",
+        "F1:import(65)": "custom2",
+        "F1:import(66)": "custom2",
+        "F1:import(67)": "custom2",
+        "F1:import(82)": "custom2",
+        "F1:import(83)": "custom2",
+        "F1:import(84)": "custom2",
+        "F1:import(85)": "custom2"
+      }
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 192 192 192",
+      "base_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 64 64 64",
+      "base_color": [
+        0.25098,
+        0.25098,
+        0.25098
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

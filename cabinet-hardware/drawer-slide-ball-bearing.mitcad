@@ -1,0 +1,211 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "L",
+      "expression": "450 mm",
+      "unit": "mm",
+      "value": 450.0,
+      "comment": ""
+    },
+    {
+      "name": "H",
+      "expression": "45 mm",
+      "unit": "mm",
+      "value": 45.0,
+      "comment": ""
+    },
+    {
+      "name": "T",
+      "expression": "12.7 mm",
+      "unit": "mm",
+      "value": 12.7,
+      "comment": ""
+    },
+    {
+      "name": "G",
+      "expression": "5 mm",
+      "unit": "mm",
+      "value": 5.0,
+      "comment": ""
+    },
+    {
+      "name": "d1",
+      "expression": "T / 2",
+      "unit": "mm",
+      "value": 6.35,
+      "comment": "Cabinet member width",
+      "owner": "F1"
+    },
+    {
+      "name": "d2",
+      "expression": "T / 2",
+      "unit": "mm",
+      "value": 6.35,
+      "comment": "Drawer member y",
+      "owner": "F2"
+    },
+    {
+      "name": "d3",
+      "expression": "L - G",
+      "unit": "mm",
+      "value": 445.0,
+      "comment": "Drawer member length",
+      "owner": "F2"
+    },
+    {
+      "name": "d4",
+      "expression": "T / 2",
+      "unit": "mm",
+      "value": 6.35,
+      "comment": "Drawer member width",
+      "owner": "F2"
+    },
+    {
+      "name": "d5",
+      "expression": "H - G",
+      "unit": "mm",
+      "value": 40.0,
+      "comment": "Drawer member height",
+      "owner": "F2"
+    },
+    {
+      "name": "Length",
+      "expression": "'450'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Cabinet member",
+      "type": "box",
+      "plane": "xy",
+      "corner": [
+        0.0,
+        0.0
+      ],
+      "length": "L",
+      "width": "d1",
+      "height": "H",
+      "operation": "new_body"
+    },
+    {
+      "uid": "F2",
+      "name": "Drawer member",
+      "type": "box",
+      "plane": "xy",
+      "corner": [
+        0.0,
+        "d2"
+      ],
+      "length": "d3",
+      "width": "d4",
+      "height": "d5",
+      "operation": "join"
+    },
+    {
+      "uid": "F3",
+      "name": "mount:side",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          22.5
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Body1"
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Length"
+    ],
+    "closed": true,
+    "parameters": [
+      "L"
+    ],
+    "default": "450",
+    "rows": [
+      {
+        "name": "250",
+        "values": {
+          "L": "250 mm",
+          "Length": "'250'"
+        },
+        "designation": "Drawer slide 250 mm"
+      },
+      {
+        "name": "300",
+        "values": {
+          "L": "300 mm",
+          "Length": "'300'"
+        },
+        "designation": "Drawer slide 300 mm"
+      },
+      {
+        "name": "350",
+        "values": {
+          "L": "350 mm",
+          "Length": "'350'"
+        },
+        "designation": "Drawer slide 350 mm"
+      },
+      {
+        "name": "400",
+        "values": {
+          "L": "400 mm",
+          "Length": "'400'"
+        },
+        "designation": "Drawer slide 400 mm"
+      },
+      {
+        "name": "450",
+        "values": {
+          "L": "450 mm",
+          "Length": "'450'"
+        },
+        "designation": "Drawer slide 450 mm"
+      },
+      {
+        "name": "500",
+        "values": {
+          "L": "500 mm",
+          "Length": "'500'"
+        },
+        "designation": "Drawer slide 500 mm"
+      },
+      {
+        "name": "550",
+        "values": {
+          "L": "550 mm",
+          "Length": "'550'"
+        },
+        "designation": "Drawer slide 550 mm"
+      }
+    ]
+  }
+}

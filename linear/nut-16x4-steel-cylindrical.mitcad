@@ -55,7 +55,33 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Motedis_Trapezgewindemutter16x4R"
+      "name": "Motedis_Trapezgewindemutter16x4R",
+      "appearance": "custom1"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 140 140 155",
+      "base_color": [
+        0.54902,
+        0.54902,
+        0.607843
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

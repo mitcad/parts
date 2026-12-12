@@ -72,12 +72,214 @@
           0.0
         ]
       }
+    },
+    {
+      "uid": "F4",
+      "name": "mount:mount_a_hole_1",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0.0,
+          28.0355,
+          -22.5
+        ],
+        "x_axis": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F5",
+      "name": "mount:mount_a_hole_2",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0.0,
+          28.5886,
+          22.5
+        ],
+        "x_axis": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F6",
+      "name": "mount:mount_a_hole_3",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0.0,
+          67.9381,
+          -22.5
+        ],
+        "x_axis": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F7",
+      "name": "mount:mount_a_hole_4",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0.0,
+          67.9381,
+          22.5
+        ],
+        "x_axis": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F8",
+      "name": "mount:mount_b_hole_1",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "origin": [
+          -28.0355,
+          0.0,
+          -22.5
+        ],
+        "x_axis": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F9",
+      "name": "mount:mount_b_hole_2",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "origin": [
+          -28.5886,
+          0.0,
+          22.5
+        ],
+        "x_axis": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F10",
+      "name": "mount:mount_b_hole_3",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "origin": [
+          -67.9381,
+          0.0,
+          22.5
+        ],
+        "x_axis": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F11",
+      "name": "mount:mount_b_hole_4",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "origin": [
+          -67.9381,
+          0.0,
+          -22.5
+        ],
+        "x_axis": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
     }
   ],
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Motedis_S10BBR90"
+      "name": "Motedis_S10BBR90",
+      "appearance": "custom1"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 229 234 237",
+      "base_color": [
+        0.898039,
+        0.917647,
+        0.929412
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

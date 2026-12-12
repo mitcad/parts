@@ -69,11 +69,89 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "POWER CLAMP 40x40 HOLES, HORIZONTAL"
+      "name": "POWER CLAMP 40x40 HOLES, HORIZONTAL",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b1",
-      "name": "HANDLE FOR POWER CLAMP 40x40 HOLES, HORIZONTAL- copia"
+      "name": "HANDLE FOR POWER CLAMP 40x40 HOLES, HORIZONTAL- copia",
+      "appearance": "custom1",
+      "face_appearances": {
+        "F1:import(101)": "custom2",
+        "F1:import(102)": "custom2",
+        "F1:import(103)": "custom2",
+        "F1:import(104)": "custom2",
+        "F1:import(105)": "custom2",
+        "F1:import(106)": "custom2",
+        "F1:import(107)": "custom2",
+        "F1:import(108)": "custom2",
+        "F1:import(109)": "custom2",
+        "F1:import(110)": "custom2",
+        "F1:import(111)": "custom2",
+        "F1:import(112)": "custom2",
+        "F1:import(113)": "custom2",
+        "F1:import(114)": "custom2",
+        "F1:import(115)": "custom2",
+        "F1:import(116)": "custom2",
+        "F1:import(117)": "custom2",
+        "F1:import(118)": "custom2",
+        "F1:import(119)": "custom2",
+        "F1:import(120)": "custom2",
+        "F1:import(121)": "custom2",
+        "F1:import(122)": "custom2",
+        "F1:import(123)": "custom2",
+        "F1:import(124)": "custom2",
+        "F1:import(125)": "custom2",
+        "F1:import(126)": "custom2"
+      }
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 191 191 191",
+      "base_color": [
+        0.74902,
+        0.74902,
+        0.74902
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 178 0 0",
+      "base_color": [
+        0.698039,
+        0.0,
+        0.0
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

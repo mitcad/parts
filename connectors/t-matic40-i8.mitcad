@@ -91,11 +91,38 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Motedis_CEV-E8-FC-ON"
+      "name": "Motedis_CEV-E8-FC-ON",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b1",
-      "name": "DIN912 M8x35 Turning"
+      "name": "DIN912 M8x35 Turning",
+      "appearance": "custom1"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 191 191 191",
+      "base_color": [
+        0.74902,
+        0.74902,
+        0.74902
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

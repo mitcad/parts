@@ -1,0 +1,158 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "W",
+      "expression": "1220 mm",
+      "unit": "mm",
+      "value": 1220.0,
+      "comment": ""
+    },
+    {
+      "name": "H",
+      "expression": "2440 mm",
+      "unit": "mm",
+      "value": 2440.0,
+      "comment": ""
+    },
+    {
+      "name": "T",
+      "expression": "18 mm",
+      "unit": "mm",
+      "value": 18.0,
+      "comment": ""
+    },
+    {
+      "name": "Thickness",
+      "expression": "'18'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Sheet",
+      "type": "box",
+      "plane": "xy",
+      "corner": [
+        0.0,
+        0.0
+      ],
+      "length": "W",
+      "width": "H",
+      "height": "T",
+      "operation": "new_body"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:face",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Body1",
+      "appearance": "panel_mdf"
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Thickness"
+    ],
+    "closed": true,
+    "parameters": [
+      "T"
+    ],
+    "default": "18",
+    "rows": [
+      {
+        "name": "3",
+        "values": {
+          "T": "3 mm",
+          "Thickness": "'3'"
+        }
+      },
+      {
+        "name": "6",
+        "values": {
+          "T": "6 mm",
+          "Thickness": "'6'"
+        }
+      },
+      {
+        "name": "9",
+        "values": {
+          "T": "9 mm",
+          "Thickness": "'9'"
+        }
+      },
+      {
+        "name": "12",
+        "values": {
+          "T": "12 mm",
+          "Thickness": "'12'"
+        }
+      },
+      {
+        "name": "16",
+        "values": {
+          "T": "16 mm",
+          "Thickness": "'16'"
+        }
+      },
+      {
+        "name": "18",
+        "values": {
+          "T": "18 mm",
+          "Thickness": "'18'"
+        }
+      },
+      {
+        "name": "22",
+        "values": {
+          "T": "22 mm",
+          "Thickness": "'22'"
+        }
+      },
+      {
+        "name": "25",
+        "values": {
+          "T": "25 mm",
+          "Thickness": "'25'"
+        }
+      },
+      {
+        "name": "30",
+        "values": {
+          "T": "30 mm",
+          "Thickness": "'30'"
+        }
+      }
+    ]
+  }
+}

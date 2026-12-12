@@ -77,7 +77,94 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Motedis_HRC25FL-SZ-V0-N"
+      "name": "Motedis_HRC25FL-SZ-V0-N",
+      "appearance": "custom1",
+      "face_appearances": {
+        "F1:import(100)": "custom2",
+        "F1:import(101)": "custom2",
+        "F1:import(102)": "custom2",
+        "F1:import(103)": "custom2",
+        "F1:import(104)": "custom2",
+        "F1:import(105)": "custom2",
+        "F1:import(106)": "custom2",
+        "F1:import(111)": "custom2",
+        "F1:import(112)": "custom2",
+        "F1:import(113)": "custom2",
+        "F1:import(114)": "custom2",
+        "F1:import(115)": "custom2",
+        "F1:import(116)": "custom2",
+        "F1:import(117)": "custom2",
+        "F1:import(118)": "custom2",
+        "F1:import(119)": "custom2",
+        "F1:import(120)": "custom2",
+        "F1:import(121)": "custom2",
+        "F1:import(32)": "custom2",
+        "F1:import(33)": "custom2",
+        "F1:import(34)": "custom2",
+        "F1:import(35)": "custom2",
+        "F1:import(60)": "custom2",
+        "F1:import(61)": "custom2",
+        "F1:import(62)": "custom2",
+        "F1:import(63)": "custom2",
+        "F1:import(64)": "custom2",
+        "F1:import(65)": "custom2",
+        "F1:import(69)": "custom2",
+        "F1:import(72)": "custom2",
+        "F1:import(73)": "custom2",
+        "F1:import(74)": "custom2",
+        "F1:import(75)": "custom2",
+        "F1:import(84)": "custom2",
+        "F1:import(98)": "custom2",
+        "F1:import(99)": "custom2"
+      }
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 255 255 255",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 64 64 64",
+      "base_color": [
+        0.25098,
+        0.25098,
+        0.25098
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

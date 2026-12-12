@@ -23,6 +23,24 @@ copied):
   M12 and M14, and DIN 934's widths and heights. Each row of a component
   names the standards whose tables have it; a supplier's length in no
   table is marked non-standard.
+- ASME B18.2.1, hex cap screws (finished hex bolts), inch: width across
+  flats and head height (basic), 1/4 to 3/4 in; the thread length
+  2 D + 1/4 in. The lengths are a selection of the common stock lengths.
+- ASME B18.2.2, hex nuts, inch: width across flats and height (basic).
+- ASME B18.22.1, type A plain washers, the preferred sizes of the narrow
+  and wide series: inside and outside diameter, thickness (basic).
+- ASME B1.1, Unified inch screw threads: the UNC and UNF threads per inch
+  of each size (parameter P = 1 in / threads per inch).
+- Blind rivet nuts, open end, round body, M4 to M10, flat and reduced
+  head, steel and aluminum: no ISO or EN standard tabulates them; the
+  mounting hole, body and head diameters, head heights, grip ranges and
+  body lengths are MitCad's own tabulation of the values rivet nut makers'
+  catalogues commonly publish, the table the Hole's Rivet Nut option reads
+  (core/model/data/hole_sizes.json, `rivet_nut`). Check a maker's data
+  sheet for critical work.
+
+The inch fasteners' dimensions are written in inches, exactly (`0.15625
+in`, `1 in / 13`), and are 25.4 mm per inch in the model.
 
 The suppliers' part numbers, materials and finishes of the rows (Würth,
 Etra) were read from their public catalogue pages on the date each entry
@@ -243,6 +261,9 @@ standards and tables named below.
 - angular-bearing-3200-2rs (Angular contact ball bearing 3200/5200 2RS, 10x30x14.3): uncategorized/angular-ball-bearing-3200-5200-2RS-10x30x143mm/Schraegkugellager_3200_5200_2RS_10x30x14,3mm.stp; Motedis 1490; https://www.motedis.com/en/angular-ball-bearing-3200-5200-2RS-10x30x143mm
 - angular-bearing-12x32x10 (Angular contact ball bearing 12x32x10, plastic): uncategorized/Angular-contact-ball-bearings-12x32x10/Schraegkugellager_12x32x10.stp; Motedis 9642; https://www.motedis.com/en/Angular-contact-ball-bearings-12x32x10
 - angular-bearing-15x35x15-9 (Angular contact ball bearing 15x35x15.9, plastic): uncategorized/Angular-contact-ball-bearings-15x35x159/Schraegkugellager_15x35x15.9.stp; Motedis 9645; https://www.motedis.com/en/Angular-contact-ball-bearings-15x35x159
+- hinge-concealed-35 (Concealed cup hinge 35 mm): the supplier's dimensions
+- hinge-butt (Butt hinge): the supplier's dimensions
+- drawer-slide-ball-bearing (Ball-bearing drawer slide): the supplier's dimensions
 - cap20x20-i5 (Cover cap 20x20 I-type slot 5): slot-profile-accessories/Cover-Cap-20-I-Type-slot-5/Motedis_PTS5I20x20.stp; Motedis PTS5I20x20; https://www.motedis.com/en/Cover-Cap-20-I-Type-slot-5
 - cap20x10-i5 (Cover cap 20x10 I-type slot 5): slot-profile-accessories/Cover-Cap-20x10-I-Type-slot-5/Motedis-771/Motedis_771.stp; Motedis 771; https://www.motedis.com/en/Cover-Cap-20x10-I-Type-slot-5
 - cap20x40-i5 (Cover cap 20x40 I-type slot 5): slot-profile-accessories/Cover-Cap-20x40-I-Type-slot-5/Motedis_PTS5I20x40.stp; Motedis PTS5I20x40; https://www.motedis.com/en/Cover-Cap-20x40-I-Type-slot-5
@@ -814,6 +835,7 @@ standards and tables named below.
 - p20x40-b6 (Profile 20x40 B-type slot 6): aluminium-profiles/Profile-20x40-B-Typ-Slot-6/Motedis_20x40 B-Typ Nut 6.stp; Motedis 20x40 B-Typ Nut 6; https://www.motedis.com/en/Profile-20x40-B-Typ-Slot-6
 - p20x60-b6 (Profile 20x60 B-type slot 6): aluminium-profiles/Profile-20x60-B-Typ-Slot-6/Motedis_Profile_20x60_B-Type_slot_6.stp; Motedis 20x60 B-Typ Nut 6; https://www.motedis.com/en/Profile-20x60-B-Typ-Slot-6
 - p40x10-b6 (Profile 40x10 B-type slot 6): aluminium-profiles/Profile-40x10-B-Type-slot-6/Motedis-10x40-nut-6/Motedis_10x40 nut 6.stp; Motedis 10x40 nut 6; https://www.motedis.com/en/Profile-40x10-B-Type-slot-6
+- p40x40-b6 (Profile 40x40 B-type slot 6): aluminium-profiles/Profile-40x40-B-type-slot-6/Motedis-profile-40x40-B-Type-slot-6/Motedis_profile 40x40 B-Type slot 6.stp; Motedis 40x40 nut 6; https://www.motedis.com/en/Profile-40x40-B-type-slot-6
 - p60x60-b6 (Profile 60x60 B-type slot 6): aluminium-profiles/Profile-60x60-B-Typ-Slot-6/Profile_60x60_6N_B-Type_Slot_6.stp; Motedis 60x60 B-Typ Nut 6; https://www.motedis.com/en/Profile-60x60-B-Typ-Slot-6
 - p11x20-b8 (Profile 11x20 B-type slot 8): aluminium-profiles/Profile-11x20-B-Type-Slot-8/Motedis_16730.stp; Motedis 16730; https://www.motedis.com/en/Profile-11x20-B-Type-Slot-8
 - p19x30-b8 (Profile 19x30 B-type slot 8): aluminium-profiles/Profile-19x30-B-Type-Slot-8/Motedis_14577.stp; Motedis 14577; https://www.motedis.com/en/Profile-19x30-B-Type-Slot-8
@@ -841,8 +863,12 @@ standards and tables named below.
 - p20x40-i5 (Profile 20x40 I-type slot 5): aluminium-profiles/Profile-20x40-I-Type-slot-5/Motedis_Profile 20x40 I-Type slot 5.stp; Motedis 20x40 I-Typ Nut 5; https://www.motedis.com/en/Profile-20x40-I-Type-slot-5
 - p20x60-i5 (Profile 20x60 I-type slot 5): aluminium-profiles/Profile-20x60-I-Type-slot-5/Motedis_Profile 20x60 I-Type slot 5.stp; Motedis 20x60 I-Typ Nut 5; https://www.motedis.com/en/Profile-20x60-I-Type-slot-5
 - p20x80-i5 (Profile 20x80 I-type slot 5): aluminium-profiles/Profile-20x80-I-Type-slot-5/Motedis_20x80 I-Typ Nut 5.stp; Motedis 20x80 I-Typ Nut 5; https://www.motedis.com/en/Profile-20x80-I-Type-slot-5
+- p40x10-i5 (Profile 40x10 I-type slot 5): aluminium-profiles/Profile-40x10-I-Type-slot-5/Motedis-profile-40x10-I-Type-slot-5/Motedis_profile 40x10 I-Type slot 5.stp; Motedis 10x40 nut 5; https://www.motedis.com/en/Profile-40x10-I-Type-slot-5
 - p40x40-i5 (Profile 40x40 I-type slot 5): aluminium-profiles/Profile-40x40-I-Type-Slot-5/Motedis_Profile 40x40 I-Type slot 5.stp; Motedis I5 4040; https://www.motedis.com/en/Profile-40x40-I-Type-Slot-5
+- p30x12l-i6 (Profile 30x12L I-type slot 6): aluminium-profiles/Profile-30x120L-I-Type-Slot-6-Copy/Motedis-profile-30x12-I-Type-slot-6/Motedis_profile 30x12 I-Type slot 6.stp; Motedis 12x30 nut 6; https://www.motedis.com/en/Profile-30x120L-I-Type-Slot-6-Copy
+- p30x30l-i6 (Profile 30x30L I-type slot 6): aluminium-profiles/Profile-30x30L-I-Type-Slot-6/Motedis_019597.stp; Motedis 019597; https://www.motedis.com/en/Profile-30x30L-I-Type-Slot-6
 - p30x60l-i6 (Profile 30x60L I-type slot 6): aluminium-profiles/Profile-30x60L-I-Type-Slot-6/Motedis_019598.stp; Motedis 019598; https://www.motedis.com/en/Profile-30x60L-I-Type-Slot-6
+- p60x12l-i6 (Profile 60x12L I-type slot 6): aluminium-profiles/Profile-60x12L-I-Type-Slot-6/Motedis-profile-60x12-I-Type-slot-6/Motedis_profile 60x12 I-Type slot 6.stp; Motedis 12x60 nut 6; https://www.motedis.com/en/Profile-60x12L-I-Type-Slot-6
 - p60x120l-i6 (Profile 60x120L I-type slot 6): aluminium-profiles/Profile-60x120L-I-Type-Slot-6/Motedis_Profile P60x120L I-Type Slot 6.stp; Motedis 17161; https://www.motedis.com/en/Profile-60x120L-I-Type-Slot-6
 - p20x55-i8 (Profile 20x55 I-type slot 8, Panel connection profile): aluminium-profiles/Profile-20x55-I-Type-Slot-8-Panel-connection-profile/Motedis_Profile 20x55 I-Type Slot 8-Panel connection profile.stp; Motedis I8 2055; https://www.motedis.com/en/Profile-20x55-I-Type-Slot-8-Panel-connection-profile
 - p20x152-i8 (Profile 20x152 I-type slot 8, Panel profile): aluminium-profiles/Profile-20x152-I-Type-Slot-8-Panel-profile/Motedis Profile 20x152 I-Type Slot 8-Panel profile.stp; Motedis I8 20152; https://www.motedis.com/en/Profile-20x152-I-Type-Slot-8-Panel-profile
@@ -855,6 +881,7 @@ standards and tables named below.
 - p40x40-3n-i8 (Profile 40x40 3N I-type slot 8): aluminium-profiles/Profile-40x40-3N-I-Type-slot-8/Motedis_Profile 40x40 3N I-Type slot 8.stp; Motedis 10414; https://www.motedis.com/en/Profile-40x40-3N-I-Type-slot-8
 - p40x40-lr-i8 (Profile 40x40 LR I-type slot 8): aluminium-profiles/Profile-40x40-LR-I-Type-slot-8/Motedis_Profile 40x40 LR I-Type slot 8.stp; Motedis 10995; https://www.motedis.com/en/Profile-40x40-LR-I-Type-slot-8
 - p40x40l-i8 (Profile 40x40L I-type slot 8): aluminium-profiles/Profile-40x40L-I-Type-slot-8/P40L_N8_I.stp; Motedis 40x40L I-Typ Nut 8; https://www.motedis.com/en/Profile-40x40L-I-Type-slot-8
+- p40x80-ul-2n180g-i8 (Profile 40x80 UL 2N180G I-type slot 8): aluminium-profiles/Profile-40x80-UL-2N180G-I-type-slot-8/Motedis-profile-40x80-UL-2N180-I-Type-slot-8/Motedis_profile 40x80 UL 2N180 I-Type slot 8.stp; Motedis I8 4080E2NP; https://www.motedis.com/en/Profile-40x80-UL-2N180G-I-type-slot-8
 - p40x80e-3n-i8 (Profile 40x80E 3N I-type slot 8): aluminium-profiles/Profile-40x80E-3N-I-type-slot-8/Motedis_Profile_40x80E_3N_I-Type_Slot_8.stp; Motedis 10383; https://www.motedis.com/en/Profile-40x80E-3N-I-type-slot-8
 - p40x80l-4n-i8 (Profile 40x80L 4N I-type slot 8): aluminium-profiles/Profile-40x80L-4N-I-Type-slot-8/Motedis_Profile 40x80L 4N I-Type slot 8.stp; Motedis 10415; https://www.motedis.com/en/Profile-40x80L-4N-I-Type-slot-8
 - p40x80l-i8 (Profile 40x80L I-type slot 8): aluminium-profiles/Profile-40x80L-I-type-slot-8/Motedis_Profile 40x80L I-Type slot 8.stp; Motedis 40x80L I-Typ Nut 8; https://www.motedis.com/en/Profile-40x80L-I-type-slot-8
@@ -905,10 +932,14 @@ standards and tables named below.
 - connector-screw (Connector screw): common sizes of connector screws for brackets and hangers
 - ring-nail (Ring shank nail): common sizes of ring shank nails and anchor nails
 - structural-screw (Structural screw, washer head): common sizes of structural timber screws
+- lumber-dimensional (Dimensional lumber (inch)): the minimum dressed dry sizes of the American Softwood Lumber Standard (PS 20) for nominal inch sizes
 - timber-planed (Planed timber): industry-standard sizes of planed timber (at 20 % moisture)
 - timber-sawn (Sawn timber): industry-standard sizes of sawn timber (nominal at 20 % moisture)
 - plywood-spruce (Spruce plywood): common thicknesses and sheet sizes of spruce plywood
 - plywood-birch (Birch plywood): common thicknesses and sheet sizes of birch plywood
+- osb-3 (OSB/3 board): common thicknesses and sheet sizes of OSB/3
+- chipboard-p5 (Chipboard P5): common thicknesses and sheet sizes of moisture-resistant chipboard (P5)
+- mdf (MDF): common thicknesses and sheet sizes of medium-density fibreboard (mitcad#2604, step 4)
 - floorboard-tg (Floorboard, tongue and groove): industry-standard sizes and cover widths of tongue and groove floorboards (at 20 % moisture)
 - panel-board-tg (Panel board, tongue and groove): industry-standard sizes and cover widths of tongue and groove panel boards (at 20 % moisture)
 - tube-d20-core (Circular tube with core for thread, aluminium anodized, D19.98): laser-cut-plates-semi-finished-products-tube-systems-cable-conduit/Circular-tube-with-core-for-thread-aluminium-anodized-1998mm/Motedis-Tube19-98/Motedis_Tube19,98.stp; Motedis Tube19,98; https://www.motedis.com/en/Circular-tube-with-core-for-thread-aluminium-anodized-1998mm

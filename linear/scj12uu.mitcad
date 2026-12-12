@@ -119,19 +119,71 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "LM12-UU"
+      "name": "LM12-UU",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b1",
-      "name": "SC12UU"
+      "name": "SC12UU",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b2",
-      "name": "DIN 472 22 x 1"
+      "name": "DIN 472 22 x 1",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b3",
-      "name": "DIN 472 22 x 1 (2)"
+      "name": "DIN 472 22 x 1 (2)",
+      "appearance": "custom2"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 192 192 192",
+      "base_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 163 163 175",
+      "base_color": [
+        0.639216,
+        0.639216,
+        0.686275
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

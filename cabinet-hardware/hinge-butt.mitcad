@@ -1,0 +1,177 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "L",
+      "expression": "50 mm",
+      "unit": "mm",
+      "value": 50.0,
+      "comment": ""
+    },
+    {
+      "name": "B",
+      "expression": "20 mm",
+      "unit": "mm",
+      "value": 20.0,
+      "comment": ""
+    },
+    {
+      "name": "T",
+      "expression": "1.5 mm",
+      "unit": "mm",
+      "value": 1.5,
+      "comment": ""
+    },
+    {
+      "name": "P",
+      "expression": "5 mm",
+      "unit": "mm",
+      "value": 5.0,
+      "comment": ""
+    },
+    {
+      "name": "d1",
+      "expression": "-B",
+      "unit": "mm",
+      "value": -20.0,
+      "comment": "Leaf B y",
+      "owner": "F2"
+    },
+    {
+      "name": "Length",
+      "expression": "'50'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Leaf A",
+      "type": "box",
+      "plane": "xy",
+      "corner": [
+        0.0,
+        0.0
+      ],
+      "length": "L",
+      "width": "B",
+      "height": "T",
+      "operation": "new_body"
+    },
+    {
+      "uid": "F2",
+      "name": "Leaf B",
+      "type": "box",
+      "plane": "xy",
+      "corner": [
+        0.0,
+        "d1"
+      ],
+      "length": "L",
+      "width": "B",
+      "height": "T",
+      "operation": "join"
+    },
+    {
+      "uid": "F3",
+      "name": "Knuckle",
+      "type": "cylinder",
+      "plane": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "P",
+      "height": "L",
+      "operation": "join"
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Body1"
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Length"
+    ],
+    "closed": true,
+    "parameters": [
+      "L",
+      "B",
+      "T",
+      "P"
+    ],
+    "default": "50",
+    "rows": [
+      {
+        "name": "25",
+        "values": {
+          "B": "10 mm",
+          "L": "25 mm",
+          "Length": "'25'",
+          "P": "3 mm",
+          "T": "1 mm"
+        },
+        "designation": "Butt hinge 25 mm"
+      },
+      {
+        "name": "40",
+        "values": {
+          "B": "16 mm",
+          "L": "40 mm",
+          "Length": "'40'",
+          "P": "4 mm",
+          "T": "1.2 mm"
+        },
+        "designation": "Butt hinge 40 mm"
+      },
+      {
+        "name": "50",
+        "values": {
+          "B": "20 mm",
+          "L": "50 mm",
+          "Length": "'50'",
+          "P": "5 mm",
+          "T": "1.5 mm"
+        },
+        "designation": "Butt hinge 50 mm"
+      },
+      {
+        "name": "75",
+        "values": {
+          "B": "25 mm",
+          "L": "75 mm",
+          "Length": "'75'",
+          "P": "6 mm",
+          "T": "2 mm"
+        },
+        "designation": "Butt hinge 75 mm"
+      }
+    ]
+  }
+}

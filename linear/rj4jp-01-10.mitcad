@@ -55,7 +55,33 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "Motedis_Linear_plain_bearing_IGUS_RJ4JP_01_10_2"
+      "name": "Motedis_Linear_plain_bearing_IGUS_RJ4JP_01_10_2",
+      "appearance": "custom1"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 189 186 171",
+      "base_color": [
+        0.741176,
+        0.729412,
+        0.670588
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

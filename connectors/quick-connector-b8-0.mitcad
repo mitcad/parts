@@ -119,19 +119,123 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "099b08110700R01_Standard"
+      "name": "099b08110700R01_Standard",
+      "appearance": "custom1",
+      "face_appearances": {
+        "F1:import(40)": "custom3"
+      }
     },
     {
       "uid": "F1.b1",
-      "name": "340ME409_Standard"
+      "name": "340ME409_Standard",
+      "appearance": "custom2",
+      "face_appearances": {
+        "F1:import(97)": "custom3"
+      }
     },
     {
       "uid": "F1.b2",
-      "name": "099b08110700R02_099b08110700s02"
+      "name": "099b08110700R02_099b08110700s02",
+      "appearance": "custom3"
     },
     {
       "uid": "F1.b3",
-      "name": "4Din914M0810MS02_099b08110700-3"
+      "name": "4Din914M0810MS02_099b08110700-3",
+      "appearance": "custom4"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 204 206 204",
+      "base_color": [
+        0.8,
+        0.807843,
+        0.8
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 228 233 237",
+      "base_color": [
+        0.894118,
+        0.913725,
+        0.929412
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom3",
+      "name": "Imported color 192 192 192",
+      "base_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom4",
+      "name": "Imported color 165 158 150",
+      "base_color": [
+        0.647059,
+        0.619608,
+        0.588235
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

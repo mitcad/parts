@@ -169,27 +169,104 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "PJ_Half-SP.PJ4040"
+      "name": "PJ_Half-SP.PJ4040",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b1",
-      "name": "PJ_Half-SP.PJ4040 (2)"
+      "name": "PJ_Half-SP.PJ4040 (2)",
+      "appearance": "custom1"
     },
     {
       "uid": "F1.b2",
-      "name": "Washer-SP.PJ4040"
+      "name": "Washer-SP.PJ4040",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b3",
-      "name": "Washer-SP.PJ4040 (2)"
+      "name": "Washer-SP.PJ4040 (2)",
+      "appearance": "custom2"
     },
     {
       "uid": "F1.b4",
-      "name": "DIN 7991 - M6  x  14"
+      "name": "DIN 7991 - M6  x  14",
+      "appearance": "custom3"
     },
     {
       "uid": "F1.b5",
-      "name": "DIN 7991 - M6  x  14 (2)"
+      "name": "DIN 7991 - M6  x  14 (2)",
+      "appearance": "custom3"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 191 191 191",
+      "base_color": [
+        0.74902,
+        0.74902,
+        0.74902
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 128 128 128",
+      "base_color": [
+        0.501961,
+        0.501961,
+        0.501961
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom3",
+      "name": "Imported color 190 188 186",
+      "base_color": [
+        0.745098,
+        0.737255,
+        0.729412
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }

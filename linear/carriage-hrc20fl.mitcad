@@ -77,7 +77,82 @@
   "bodies": [
     {
       "uid": "F1.b0",
-      "name": "HRC20FL-block-X2"
+      "name": "HRC20FL-block-X2",
+      "appearance": "custom1",
+      "face_appearances": {
+        "F1:import(2)": "custom2",
+        "F1:import(29)": "custom2",
+        "F1:import(3)": "custom2",
+        "F1:import(300)": "custom2",
+        "F1:import(301)": "custom2",
+        "F1:import(302)": "custom2",
+        "F1:import(33)": "custom2",
+        "F1:import(34)": "custom2",
+        "F1:import(35)": "custom2",
+        "F1:import(36)": "custom2",
+        "F1:import(37)": "custom2",
+        "F1:import(42)": "custom2",
+        "F1:import(44)": "custom2",
+        "F1:import(45)": "custom2",
+        "F1:import(46)": "custom2",
+        "F1:import(67)": "custom2",
+        "F1:import(68)": "custom2",
+        "F1:import(69)": "custom2",
+        "F1:import(70)": "custom2",
+        "F1:import(71)": "custom2",
+        "F1:import(90)": "custom2",
+        "F1:import(91)": "custom2",
+        "F1:import(92)": "custom2",
+        "F1:import(93)": "custom2"
+      }
+    }
+  ],
+  "appearances": [
+    {
+      "id": "custom1",
+      "name": "Imported color 192 192 192",
+      "base_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    },
+    {
+      "id": "custom2",
+      "name": "Imported color 64 64 64",
+      "base_color": [
+        0.25098,
+        0.25098,
+        0.25098
+      ],
+      "metalness": 0.0,
+      "roughness": 0.5,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
     }
   ]
 }
